@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 800" width="100%" height="auto" style="background:#071224; border-radius:24px; font-family:'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;">
+  <defs>
+    <!-- Zemin Gradyanı (Derin Gece Mavisi) -->
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09203F"/>
+      <stop offset="100%" stop-color="#040e1c"/>
+    </linearGradient>
+
+    <!-- MRY Siber Mavi Gradyan -->
+    <linearGradient id="tech-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+
+    <!-- QR Kart Çerçeve Gölgesi -->
+    <filter id="qr-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- KART ARKA PLANI -->
+  <rect width="600" height="800" rx="24" fill="url(#card-bg)"/>
+
+  <!-- Üst Kısım: MRYTECH Logo ve Kişi Başlığı -->
+  <g transform="translate(50, 45)">
+    <!-- MRYTECH Koyu Zemin Tipografisi -->
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="34" letter-spacing="-0.5" fill="#FFFFFF">
+      MRY<tspan fill="#00D2FF" font-weight="600">TECH</tspan>
+    </text>
+    <text x="2" y="52" font-family="'Inter', sans-serif" font-weight="600" font-size="9" letter-spacing="4.5" fill="#94A3B8">
+      INFORMATION TECHNOLOGIES
+    </text>
+
+    <!-- Yönetici Unvanı -->
+    <text x="500" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="20" fill="#FFFFFF" text-anchor="end">FİKRİ MİLAS</text>
+    <text x="500" y="50" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#00D2FF" text-anchor="end">Managing Director</text>
+  </g>
+
+  <line x1="50" y1="125" x2="550" y2="125" stroke="#17355B" stroke-width="1.2"/>
+
+  <!-- ================= QR KOD VE LOGO ALANI ================= -->
+  <g transform="translate(85, 155)">
+    <!-- Beyaz QR Tabanı (430 x 430 px) -->
+    <rect width="430" height="430" rx="20" fill="#FFFFFF" filter="url(#qr-shadow)"/>
+
+    <!-- Yüksek Hata Düzeltmeli (Level H) Canlı vCard QR Kodu -->
+    <image href="https://api.qrserver.com/v1/create-qr-code/?size=1000x1000&amp;ecc=H&amp;margin=3&amp;data=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3AMilas%3BFikri%0AFN%3AFikri%20Milas%0ATITLE%3AManaging%20Director%0AORG%3AMRYTECH%20Information%20Technologies%0ATEL%3A%2B905322069858%0AEMAIL%3Afikri%40mrytech.com.tr%0AURL%3Ahttps%3A%2F%2Fwww.mrytech.com.tr%0AADR%3A%3B%3BMetropol%20Istanbul%20C1%20Block%20No%3A2B%20%2F%20131%3BAtasehir%3BIstanbul%3B34758%3BTURKEY%0AEND%3AVCARD" x="15" y="15" width="400" height="400" preserveAspectRatio="xMidYMid meet"/>
+
+    <!-- ================= MERKEZİ MRYTECH İKON ROZETİ ================= -->
+    <!-- Rozet Koruma Katmanı (QR Hücrelerini Maskeleyen Beyaz Sınır & Derin Gece Mavisi Zemin) -->
+    <g transform="translate(169, 169)">
+      <rect x="0" y="0" width="92" height="92" rx="22" fill="#09203F" stroke="#FFFFFF" stroke-width="5"/>
+      
+      <!-- Orijinal MRYTECH Kamera Lensi ve IP Ağ Düğümleri Vektörü -->
+      <g transform="translate(6, 6) scale(0.72)">
+        <!-- Sol Ağ Düğümleri / Pin Bağlantıları -->
+        <line x1="10" y1="42" x2="42" y2="42" stroke="#00D2FF" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="10" cy="42" r="8" fill="#00D2FF"/>
+        <circle cx="10" cy="42" r="3.5" fill="#09203F"/>
+
+        <line x1="10" y1="74" x2="42" y2="74" stroke="#00D2FF" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="10" cy="74" r="8" fill="#00D2FF"/>
+        <circle cx="10" cy="74" r="3.5" fill="#09203F"/>
+
+        <!-- Dış Halka & Kesikli Çember -->
+        <circle cx="66" cy="58" r="44" stroke="url(#tech-blue)" stroke-width="6" stroke-dasharray="205 28" stroke-linecap="round" fill="none"/>
+
+        <!-- Kamera Diyafram Kanatları (Aperture Blades) -->
+        <path d="M 66 20 A 38 38 0 0 1 104 58 L 78 58 A 12 12 0 0 0 66 46 Z" fill="#FFFFFF"/>
+        <path d="M 104 58 A 38 38 0 0 1 66 96 L 66 70 A 12 12 0 0 0 78 58 Z" fill="#0077FE"/>
+        <path d="M 66 96 A 38 38 0 0 1 28 58 L 54 58 A 12 12 0 0 0 66 70 Z" fill="#FFFFFF"/>
+
+        <!-- Optik Merkez Sensör / Pupil -->
+        <circle cx="66" cy="58" r="10" fill="url(#tech-blue)"/>
+        <circle cx="66" cy="58" r="4.5" fill="#09203F"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================= ALT BİLGİ VE İLETİŞİM ALANI ================= -->
+  <g transform="translate(300, 630)" text-anchor="middle">
+    <!-- Talimat Metni -->
+    <text y="0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#00D2FF" letter-spacing="1">DİJİTAL KARTVİZİTİ REHBERE EKLE</text>
+    <text y="20" font-family="'Inter', sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Kamerayı QR koda doğrultarak tek tıkla kaydedebilirsiniz</text>
+
+    <!-- İletişim Detayları -->
+    <g transform="translate(0, 52)" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">
+      <text y="0">+90 532 206 98 58  •  fikri@mrytech.com.tr</text>
+      <text y="20" fill="#38BDF8">www.mrytech.com.tr</text>
+    </g>
+
+    <!-- Partnerlik Dipnotu -->
+    <text y="112" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#64748B" letter-spacing="0.5">
+      AUTHORIZED PARTNER: GENETEC &amp; VIVOTEK
+    </text>
+  </g>
+</svg>

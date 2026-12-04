@@ -1,0 +1,509 @@
+[
+  {
+    "slideNumber": 1,
+    "layout": "hero",
+    "category": "MRYTECH GÜVENLİK TEKNOLOJİLERİ | GENETEC CERTIFIED ELITE PARTNER",
+    "title": "GENETEC SECURITY CENTER OMNICAST™",
+    "subtitle": "Güvenliği Operasyonel Zekaya Dönüştüren Yeni Nesil Bütünleşik Video Yönetim Sistemi (VMS)",
+    "heroBox": {
+      "header": "GÖRÜNENDEN FAZLASI: SADECE KAYIT İZLEMEK DEĞİL, OLAY ANINDA DOĞRU AKSİYON",
+      "bullets": [
+        "Açık Mimari & Sıfır Üretici Bağımlılığı (4.500+ Sertifikalı Cihaz, 1.400+ Entegrasyon)",
+        "Gerçek Bütünleşme: Video (Omnicast), Geçiş Kontrol (Synergis), Plaka Tanıma (AutoVu) ve İnterkom (Sipelia) Tek Çatıda",
+        "Proaktif Zeka & Sorumlu Yapay Zeka: Yanlış Alarmlarda %93'e Varan Azalma (Ambient.ai & KiwiVision)",
+        "Kurumsal Güvenilirlik & Siber Savunma: Canlı KVKK Maskeleme (Privacy Protector) ve Uçtan Uca AES-256 Şifreleme"
+      ]
+    },
+    "notes": "Değerli yöneticiler ve kıymetli misafirler, hoş geldiniz.\r\nBugün sizlere, fiziksel güvenliğinizi pasif bir kamera izleme sisteminden çıkarıp, işletmenize hız, durumsal farkındalık ve operasyonel zeka katan küresel pazar lideri Genetec Security Center Omnicast platformunu sunuyoruz.\r\nMRYTECH olarak sertifikalı uzmanlığımızla, tesisinizin ihtiyaçlarına özel tasarladığımız bu mimariyi ve son kullanıcıya sunduğu somut faydaları aktaracağız."
+  },
+  {
+    "slideNumber": 2,
+    "layout": "four_cards",
+    "category": "Yönetici Özeti",
+    "title": "Sadece Kaydetmek Yetmez: Olay Anında Doğru Karar",
+    "subtitle": "Genetec, fiziksel güvenliği pasif bir maliyet kaleminden proaktif bir operasyonel değere dönüştürür.",
+    "cards": [
+      {
+        "title": "Özgür Donanım Mimarisi",
+        "badge": "ESNEKLİK & TCO",
+        "accent": "CYAN",
+        "body": "• 4.500+ sertifikalı kamera ve cihaz desteği.\r\n• Axis, Hanwha, Bosch, i-PRO vb. dilediğiniz markayı seçin.\r\n• Asla tek bir donanım üreticisine kilitlenmezsiniz.\r\n• Mevcut kameralarınızı çöpe atmadan sisteme bağlayarak yatırımınızı koruyun."
+      },
+      {
+        "title": "Gerçek Bütünleşme (Unified)",
+        "badge": "TEK EKRAN KONTROLÜ",
+        "accent": "TEAL",
+        "body": "• Sonradan yamalanmış köprüler değil, sıfırdan tek çekirdek mimari.\r\n• Video (VMS), Kartlı Geçiş (ACS) ve Plaka Tanıma (ALPR) aynı ekranda.\r\n• Tek kullanıcı arayüzü, tek veritabanı, tek kural motoru.\r\n• %50 daha az sunucu altyapısı ve çok daha düşük operasyon yükü."
+      },
+      {
+        "title": "Akıllı & Sorumlu Yapay Zeka",
+        "badge": "PROAKTİF SAVUNMA",
+        "accent": "GREEN",
+        "body": "• Dahili KiwiVision analitiği ile kişi sayma, kuyruk, ters yön tespiti.\r\n• Ambient.ai ile geçiş kontrol alarmlarında %85-%93 sahte alarm engelleme.\r\n• Sorumlu Yapay Zeka: İnsanı döngüde tutan (IA) akıllı otomasyon.\r\n• Operatör körlüğünü ve alarm yorgunluğunu kökten bitirir."
+      },
+      {
+        "title": "Kurumsal Siber Güç",
+        "badge": "GİZLİLİK & SİBER DİRENÇ",
+        "accent": "GOLD",
+        "body": "• Uçtan uca AES-256 ve SHA-256 dijital filigranlı şifreleme.\r\n• Privacy Protector ile canlı akışta anlık KVKK/GDPR anonimleştirme.\r\n• Otomatik kamera şifre ve firmware yönetimi (GUS & Firmware Vault).\r\n• Kesintisiz Failover mimarisiyle sıfır veri kaybı."
+      }
+    ],
+    "notes": "Değerli karar vericiler; geleneksel video sistemleri genelde bir vaka yaşandıktan sonra adli inceleme yapmak için kullanılır. Ancak modern kurumsal dünyada ihtiyaç, olay gerçekleştikten sonra kayıt izlemek değil; olay anında doğru aksiyonu hızla alabilmektir.\r\nGenetec Omnicast, donanım bağımsızlığı sayesinde bütçenizi tek bir üreticiye mahkum etmez. Gerçek bütünleşik yapısıyla güvenlik operatörlerinin 5 farklı program arasında kaybolmasını engeller. Yapay zeka ile sahte alarmları temizler ve en üst düzey siber güvenlik standartlarıyla kurumsal verilerinizi korur."
+  },
+  {
+    "slideNumber": 3,
+    "layout": "four_cards",
+    "category": "Sektörel Zorluklar",
+    "title": "Güvenlik Ekiplerini Zorlayan 4 Temel Darboğaz",
+    "subtitle": "Kamera sayıları ve veri hacmi artarken, kontrol odalarında verimlilik düşüyor ve riskler katlanıyor.",
+    "cards": [
+      {
+        "title": "1. Operatör Aşırı Yüklenmesi",
+        "badge": "OPERASYONEL RİSK",
+        "accent": "RED",
+        "body": "• Kontrol odalarında onlarca ekran ve yüzlerce kamera akışı.\r\n• İnsan beyni 20 dakika sonra kamera ekranındaki hareketlerin %95'ini kaçırır.\r\n• Günde binlerce sahte alarm çalması sonucu 'alarm yorgunluğu' (alarm fatigue).\r\n• Kritik olayların gözden kaçması riski."
+      },
+      {
+        "title": "2. Parçalı Sistemler (Silo)",
+        "badge": "VERİ KOPUKLUĞU",
+        "accent": "GOLD",
+        "body": "• CCTV ayrı ekranda, yangın ayrı ekranda, kartlı geçiş ayrı ekranda.\r\n• Olay anında sistemler arası geçiş yaparken harcanan dakikalar.\r\n• Veriler arasında korelasyon kurulamaması.\r\n• Her sistem için ayrı sunucu, ayrı bakım ve çoklu eğitim maliyeti."
+      },
+      {
+        "title": "3. Siber Zafiyetler & Güncelleme",
+        "badge": "SİBER SAVUNMASIZLIK",
+        "accent": "RED",
+        "body": "• Araştırmalara göre her 10 güvenlik kamerasından 7'sinin yazılımı güncel değil!\r\n• Kameralar kurumsal ağa sızmak için en savunmasız giriş noktaları haline geldi.\r\n• Yüzlerce kameranın şifresini ve yazılımını manuel güncellemek imkansıza yakın.\r\n• KVKK / GDPR veri sızıntısı cezaları."
+      },
+      {
+        "title": "4. Kontrolden Çıkan Depolama",
+        "badge": "BÜTÇE BASKISI",
+        "accent": "CYAN",
+        "body": "• 4K ve yüksek çözünürlüklü kameraların bant genişliği ve disk iştahı.\r\n• Yasal saklama sürelerinin (30 gün, 90 gün, 1 yıl) getirdiği devasa depolama maliyeti.\r\n• Yedekleme için ek sunucu (auxiliary archiver) alma zorunluluğu.\r\n• Yüksek ilk yatırım ve bakım harcamaları."
+      }
+    ],
+    "notes": "Değerli katılımcılar, bu slaytta güvenlik ve IT yöneticilerinin sahada birebir yaşadığı 4 büyük problemi özetliyoruz.\r\nBirincisi operatör körlüğü: Güvenlik görevlilerimiz ne kadar dikkatli olursa olsun, 50 kameranın üzerinde bir insan gözünün olay yakalaması imkansızdır.\r\nİkincisi sistem ayrışması: Kapı çaldığında veya alarm geldiğinde operatörün kamera ekranına geçmesi bile 30 saniye sürer.\r\nÜçüncüsü siber güvenlik: Forbes verilerine göre her 10 kameradan 7'sinin firmware'i güncel değil. Kameralar siber korsanların kurumsal ağa giriş kapısı haline geliyor.\r\nDördüncüsü ise depolama maliyetleridir. Genetec işte tam bu 4 sorunu kökten çözmek için tasarlanmıştır."
+  },
+  {
+    "slideNumber": 4,
+    "layout": "two_columns",
+    "category": "Mimari Karşılaştırma",
+    "title": "Entegre Çözümler ile Gerçek Bütünleşik Platform Arasındaki Uçurum",
+    "subtitle": "Genetec Security Center sonradan yamalanmış değil, sıfırdan tek mimari olarak geliştirilmiştir.",
+    "columns": [
+      {
+        "title": "GELENEKSEL ENTEGRASYON (YAMALI YAPI)",
+        "badge": "PİYASADAKİ ÇÖZÜMLER",
+        "accent": "RED",
+        "body": "Farklı Üreticilerin Çözümlerini API ve Eklentilerle Bağlama Çabası\r\n\r\n• Farklı Veritabanları: CCTV, geçiş kontrol ve alarmlar ayrı veri tutar; ilişkilendirme zayıftır.\r\n• Parçalı Arayüzler: Operatör bir olay anında 3-4 farklı yazılım penceresi açmak zorundadır.\r\n• Kırılgan Güncellemeler: Bir sistem güncellendiğinde diğerine bağlanan yazılım köprüleri çöker.\r\n• Çoklu Sunucu İsrafı: Her yazılım kendi sunucu altyapısını ve işletim sistemi lisansını ister.\r\n• Yüksek Eğitim Yükü: Operatör ve IT ekipleri her bir sistem için ayrı eğitim almak zorundadır.\r\n• Gizli Maliyetler: Çok sayıda üreticiyle ayrı destek ve bakım sözleşmeleri yönetilir."
+      },
+      {
+        "title": "GENETEC BÜTÜNLEŞİK PLATFORM (UNIFIED)",
+        "badge": "GENETEC ÜSTÜNLÜĞÜ",
+        "accent": "TEAL",
+        "body": "Security Center: Tek Çekirdek, Tek Veritabanı, Tek Arayüz\r\n\r\n• Tek Çekirdek Motoru (Single Engine): Omnicast (Video), Synergis (Geçiş), AutoVu (Plaka) ve Sipelia (İnterkom) doğrudan yerel konuşur.\r\n• Tek Ekranda Durumsal Farkındalık: Kapı zorlandığında kamera görüntüsü, kart sahibinin vesikalığı ve interkom paneli tek ekranda açılır.\r\n• Kesintisiz Güncelleme: Tek tıkla tüm platform aynı anda güncellenir; uyumsuzluk riski sıfırdır.\r\n• %50 Donanım Tasarrufu: Ortak sunucu ve servis altyapısıyla sunucu yatırımı yarı yarıya azalır.\r\n• Hızlı Öğrenme: Görev odaklı arayüz sayesinde operatör eğitimi saatler içinde tamamlanır.\r\n• Düşük Toplam Sahip Olma Maliyeti (TCO): Tek merkezden yönetim ve uzun ömürlü yatırım."
+      }
+    ],
+    "notes": "Bu slayt, müşterinin Genetec'i piyasadaki diğer VMS'lerden ayıran en temel farkı anlamasını sağlayan omurgadır.\r\nPiyasada pek çok firma 'biz entegreyiz' der. Ancak entegrasyon, farklı dilleri konuşan sistemleri araya çevirmenler (API/SDK) koyarak konuşturmaya çalışmaktır. Bir gün VMS güncellenir, kartlı geçiş çöker.\r\nGenetec ise 'Bütünleşik'tir (Unified). 1997'den beri tek bir çekirdek yazılmıştır. Bir kart okutulduğunda, plaka geçtiğinde veya kamera hareket gördüğünde hepsi aynı veritabanında tek bir varlık olarak işlenir. Bu sayede operatör tek bir ekranda tüm olayı saniyeler içinde çözer."
+  },
+  {
+    "slideNumber": 5,
+    "layout": "grid_2x2",
+    "category": "Donanım Özgürlüğü",
+    "title": "Asla Tek Bir Üreticiye Bağımlı Kalmayın (No Vendor Lock-in)",
+    "subtitle": "İstediğiniz kamerayı, ihtiyacınıza ve bütçenize göre özgürce seçin; mevcut altyapınızı koruyun.",
+    "cards": [
+      {
+        "title": "4.500+ Sertifikalı Cihaz Desteği",
+        "badge": "GENİŞ EKOSİSTEM",
+        "accent": "CYAN",
+        "body": "• Axis, Hanwha Vision, Bosch, i-PRO, Pelco vb. küresel kamera üreticileriyle yerel entegrasyon.\r\n• ONVIF Profile S/G/T/M desteği ile pazarın neredeyse tüm IP kameralarına tam uyum.\r\n• Bağımsız kamera sürücü paketleri (Decoupled Drivers) sayesinde VMS sürümünden bağımsız yeni kamera ekleme."
+      },
+      {
+        "title": "Mevcut Yatırımları Koruma (Brownfield)",
+        "badge": "YATIRIM KORUMA",
+        "accent": "TEAL",
+        "body": "• Mevcut analog kameralarınızı IP enkoderler üzerinden sisteme dahil edin.\r\n• Eski IP kameralarınızı çöpe atmadan kullanmaya devam edin.\r\n• Yatırımınızı zamana yayarak aşamalı modernizasyon yapın.\r\n• Donanım yenileme bütçenizi en verimli şekilde optimize edin."
+      },
+      {
+        "title": "Gelişmiş Sensör & Kamera Yelpazesi",
+        "badge": "ÇOKLU TEKNOLOJİ",
+        "accent": "GREEN",
+        "body": "• 4K, 8K, 360° panoramik ve çok sensörlü (multi-sensor) kameralar.\r\n• Çevre koruma için Termal kameralar ve Radar sensörleri.\r\n• Güvenlik personeli için Gövde Kameraları (Body Worn Cameras - BWC).\r\n• Video İnterkomlar ve sesli anons sistemleri."
+      },
+      {
+        "title": "1.400+ Yazılım Eklentisi & Partnerler",
+        "badge": "SINIRSIZ GENİŞLEME",
+        "accent": "GOLD",
+        "body": "• Yangın algılama panelleri, çevre çit sensörleri ve lazer bariyerler.\r\n• Bina otomasyonu, asansör hedef yönetim sistemleri (Elevator Dispatch).\r\n• Perakende ve bankalar için POS/Kasa ve ATM entegrasyonları.\r\n• Açık SDK mimarisi ile kurumunuza özel yazılımları bağlama esnekliği."
+      }
+    ],
+    "notes": "Pek çok donanım üreticisi kendi VMS yazılımını satarak sizi o markanın kameralarına mahkum eder. 3 yıl sonra yeni bir bina yaptığınızda ya da o markada bulunmayan özel bir termal kamera gerektiğinde çaresiz kalırsınız.\r\nGenetec bir donanım üreticisi değildir; saf bir yazılım ve mimari şirketidir. Bu sayede size tam donanım özgürlüğü sunar. İster giriş kapısında Axis, çevre hatta Hanwha, otoparkta Bosch kullanın; hepsi Genetec altında kusursuz bir uyumla çalışır.\r\nAyrıca mevcut çalışan kameralarınızı değiştirmek zorunda değilsiniz; onları doğrudan sisteme dahil ederek yatırımınızı koruruz."
+  },
+  {
+    "slideNumber": 6,
+    "layout": "three_cards_banner",
+    "category": "Kullanıcı Deneyimi",
+    "title": "Tek Ekranda Bütünleşik Durumsal Farkındalık: Security Desk",
+    "subtitle": "Operatörün önündeki karmaşayı kaldıran, yalnızca ihtiyaç duyduğu bilgiyi sunan sezgisel çalışma alanı.",
+    "cards": [
+      {
+        "title": "Görev Odaklı (Task-Based) Yapı",
+        "badge": "SEZGİSEL ARAYÜZ",
+        "accent": "CYAN",
+        "body": "• Canlı izleme, alarm yönetimi, adli inceleme ve raporlama aynı arayüzde sekmeler halinde açılır.\r\n• Operatörün dikkatini dağıtmayan, sezgisel ve temiz kullanıcı arayüzü.\r\n• Kullanıcı yetkilerine göre kişiselleştirilebilir ekran yerleşimleri.\r\n• Yeni personelin eğitim süresi günlerden saatlere iner."
+      },
+      {
+        "title": "Dinamik & GIS Harita Yönetimi",
+        "badge": "MEKANSAL KONTROL",
+        "accent": "TEAL",
+        "body": "• Kat planları, saha krokileri ve ESRI ArcGIS harita entegrasyonu.\r\n• Kameralar, kapılar, yangın alarmları ve plaka okuyucular haritada canlı parlar.\r\n• Alarm anında harita otomatik olarak olay bölgesine odaklanır.\r\n• Harita üzerinden doğrudan kapı kilitleme ve kamera yönlendirme."
+      },
+      {
+        "title": "Uyarlanabilir Akıllı Widget'lar",
+        "badge": "AKILLI KONTROLLER",
+        "accent": "GREEN",
+        "body": "• Seçilen kameraya göre PTZ kontrolleri ve anlık oynatma araçları otomatik belirir.\r\n• Kart okutulan kapıya ait kamera akışı anında pencere kenarında açılır.\r\n• Video Duvarı (Video Wall) yönetimi ile büyük ekranlara tek tıkla görüntü aktarımı.\r\n• Operatörün arama yapmasına gerek kalmadan bağlamsal kontroller."
+      }
+    ],
+    "banner": "HER YERDEN ERİŞİM: WEB İSTEMCİ & GENETEC MOBILE\r\nSahadaki güvenlik görevlileri ve yöneticiler, tablet ve akıllı telefon üzerinden canlı kameralara erişebilir, kapıları uzaktan açabilir ve olay anında sahadan canlı video yayını yaparak kontrol merkezine delil aktarabilir.",
+    "notes": "Security Desk, operatörlerin günlük mesaisini kökten değiştiren bir kullanıcı deneyimi sunar.\r\nGeleneksel sistemlerde operatörler yüzlerce kameranın alfabetik listesi içinde 'Bina 2 Kat 3 Doğu Koridoru' aramakla uğraşır. Oysa bir güvenlik olayında saniyeler hayati önem taşır.\r\nSecurity Desk'te Dinamik Harita üzerinden tesisinizi kuşbakışı görürsünüz. Hangi kapı açıldı, hangi sensör hareket gördü haritada yanıp söner. Üzerine tıkladığınızda canlı görüntü anında açılır. Ayrıca sahadaki güvenlik devriyesi tabletinden olayı anında görüp müdahale edebilir."
+  },
+  {
+    "slideNumber": 7,
+    "layout": "process_steps",
+    "category": "Operasyonel Hız",
+    "title": "Şüpheliyi Asla Kaybetmeyin: Görsel Takip (Visual Tracking)",
+    "subtitle": "Kamera arama karmaşasına son: Tek tıklamayla mekansal süreklilik içinde şüpheli takibi.",
+    "steps": [
+      {
+        "title": "1. Yarı Saydam Yönlendirme",
+        "badge": "ADIM 1: TASARIM",
+        "accent": "CYAN",
+        "body": "• Visual Tracking Designer ile kamera görüntüsündeki kapı ve çıkışlara şeffaf yön okları yerleştirilir.\r\n• Koridor veya bina çıkışlarının hangi kameraya baktığı mekansal olarak birbirine bağlanır.\r\n• Operatörün tesis mimarisini ezberlemesine gerek kalmaz.\r\n• İstenildiğinde tek tıkla açılıp kapatılabilir."
+      },
+      {
+        "title": "2. Tek Tıkla Kameraya Atlama",
+        "badge": "ADIM 2: CANLI TAKİP",
+        "accent": "TEAL",
+        "body": "• Şüpheli veya takip edilen kişi odadan çıktığında ekrandaki kapı kutucuğuna tıklanır.\r\n• Aynı video penceresi içerisinde bitişik kamera anında açılır.\r\n• Yeni pencere açmaya veya sol menüden kamera aramaya gerek yoktur.\r\n• Manuel sanal devriyeler (Guard Tour) artık zahmetsizce yapılır."
+      },
+      {
+        "title": "3. Arşivde (Playback) Kesintisiz Hız",
+        "badge": "ADIM 3: ADLİ İNCELEME",
+        "accent": "GREEN",
+        "body": "• Görsel takip özelliği geçmiş kayıtları incelerken de (Playback) birebir çalışır.\r\n• Olay anındaki şüphelinin binaya girişinden çıkışına kadarki rotası saniyeler içinde çözülür.\r\n• Geriye dönük inceleme süresi %80 oranında kısalır.\r\n• Adli delil toplama hızı zirveye ulaşır."
+      }
+    ],
+    "banner": "GELENEKSEL VMS: 15-20 DAKİKA  VS.  GENETEC VISUAL TRACKING: 15 SANİYE\r\nGeleneksel sistemlerde kaçan bir şüphelinin hangi kameraya geçtiğini bulmak için operatör listeler arasında dakikalar kaybeder. Genetec Visual Tracking ile operatör doğrudan ekrandaki kapıya tıklar ve şüpheliyi koridor koridor, kat kat tek pencerede izler!",
+    "notes": "Visual Tracking özelliği, Genetec'in sahadaki son kullanıcıyı nasıl düşündüğünün en somut örneğidir.\r\nBüyük bir hastanede, alışveriş merkezinde veya kampüste bir hırsızlık veya şüpheli şahıs ihbarı geldiğinde en büyük kabus şahsı kaybetmektir. Güvenlik görevlisi 'Bu koridorun çıkışı hangi kameraydı?' diye listeye bakarken şüpheli binayı terk eder.\r\nGenetec Visual Tracking ile ekranda kapının üzerinde küçük bir ok belirir. O oka tıkladığınız anda görüntü o kapının dışındaki kameraya geçer. Üstelik bu özellik sadece canlıda değil, geriye dönük kayıt ararken de çalışır. Saatler süren adli incelemeleri dakikalara indirir."
+  },
+  {
+    "slideNumber": 8,
+    "layout": "two_columns",
+    "category": "Yapay Zeka & Analitik",
+    "title": "Videoyu Anlamlandıran Dahili Zeka ve Sorumlu Otomasyon",
+    "subtitle": "Security Center'ın çekirdeğine gömülü KiwiVision analitiği ve insanı merkeze alan yapay zeka.",
+    "columns": [
+      {
+        "title": "KiwiVision™ Dahili Video Analitikleri",
+        "badge": "DAHİLİ ANALİTİK ÇÖZÜMLERİ",
+        "accent": "CYAN",
+        "body": "Harici Donanıma İhtiyaç Duymadan Çekirdeğe Gömülü Analitik Gücü\r\n\r\n• Yön ve Ters Hat Kontrolü: Tek yönlü geçiş noktalarında tersine hareket algılama.\r\n• Duran Araç & Şüpheli Paket: Yasaklı bölgede park eden araç veya terk edilen çanta tespiti.\r\n• Çevre Koruma (Perimeter Protection): Tesis sınır çitlerine yaklaşma veya tırmanma uyarıları.\r\n• Kişi Sayma ve Kalabalık Yoğunluğu: Alan doluluk oranları, kuyruk uzunluğu ve sosyal mesafe takibi.\r\n• Kamera Bütünlüğü Monitörü (Integrity Monitor): Kamera körleştirildiğinde, yönü değiştirildiğinde veya odağı bozulduğunda teknik ekibe anında arıza alarmı gönderir."
+      },
+      {
+        "title": "Genetec Sorumlu Yapay Zeka (Responsible AI)",
+        "badge": "ETİK & GÜVENİLİR YAPAY ZEKA",
+        "accent": "TEAL",
+        "body": "İnsanı Döngüde Tutan Akıllı Otomasyon (Intelligent Automation - IA)\r\n\r\n• İnsanı Döngüde Tutma (Humans-in-the-Loop): Yapay zeka kritik kararları kendi başına vermez; operatöre en doğru ve filtrelenmiş bilgiyi sunarak kararı insana bırakır.\r\n• Veri Gizliliği ve Yönetişim: Sadece yerel veri koruma kanunlarına (KVKK/GDPR) uygun, şeffaf ve denetlenebilir modeller kullanılır.\r\n• Güvenilirlik ve Güvenlik: Önyargılardan arındırılmış, zorlu koşullarda titizlikle test edilmiş yapay zeka algoritmaları.\r\n• Bilişsel Yükü Azaltma: Operatörü yüzlerce monoton ekranı izleme yorgunluğundan kurtarır; yalnızca gerçek tehdit anında devreye sokar."
+      }
+    ],
+    "notes": "Günümüzde yapay zeka fiziksel güvenlik sektörünün en çok konuşulan konusudur. Ancak Genetec'in yapay zekaya yaklaşımı çok farklı ve gerçekçidir: Biz buna 'Sorumlu Yapay Zeka' (Responsible AI) ve 'Akıllı Otomasyon' (Intelligent Automation - IA) diyoruz.\r\nKiwiVision analitiğimiz doğrudan Security Center'ın içine gömülüdür; ek bir analiz kutusu veya harici lisans sunucusu gerektirmez. Tesisinizde ters yöne giren aracı, şüpheli paketi, kişi sayısını ve hatta birisi kamerayı sprey boyayla kapattığında bunu anında algılar.\r\nEn önemlisi: Yapay zekamız güvenlik görevlisinin yerine geçmez; görevlinin dikkatini gerçek tehdide çekerek insan hatasını önler."
+  },
+  {
+    "slideNumber": 9,
+    "layout": "three_cards_banner",
+    "category": "İleri Tehdit Tespiti",
+    "title": "Yanlış Alarmlara Son: %85 - %93 Sahte Alarm Eliminasyonu",
+    "subtitle": "Ambient.ai Tehdit İmzası Tanıma ile kartlı geçiş ve video verisini yapay zeka anında doğrular.",
+    "cards": [
+      {
+        "title": "PACS & Video Otomatik Eşleşmesi",
+        "badge": "ANLIK ANALİZ",
+        "accent": "CYAN",
+        "body": "• Geçiş kontrol sisteminden (Synergis/PACS) gelen 'kapı zorlandı' veya 'açık kaldı' alarmları eşzamanlı video ile taranır.\r\n• Ambient.ai motoru, kapının üzerindeki kameranın akışını milisaniyeler içinde inceler.\r\n• Olay anındaki insan davranışını ve bağlamı yapay zekayla analiz eder."
+      },
+      {
+        "title": "Zararsız Olayları Otomatik Kapatma",
+        "badge": "OTOMATİK FİLTRELEME",
+        "accent": "TEAL",
+        "body": "• Kapıyı açık tutan bir kurye, taşınan bir koli veya yetkili çalışan tespit edildiğinde alarm otomatik olarak doğrulanıp kapatılır.\r\n• Operatörün ekranına gereksiz sahte alarmların düşmesi engellenir.\r\n• Günde yüzlerce kez çalan gereksiz siren ve uyarılar tamamen son bulur."
+      },
+      {
+        "title": "Gerçek Tehditlere Odaklanma",
+        "badge": "ÖNCELİKLİ MÜDAHALE",
+        "accent": "GOLD",
+        "body": "• Yalnızca yetkisiz kuyruk takibi (tailgating), silah teşhiri, zorla içeri girme veya çit tırmanma gibi gerçek olaylar Security Desk'e düşer.\r\n• Operatörün müdahale süresi 3-5 saniyeye iner.\r\n• Güvenlik ekibi kritik tehditlere %100 odaklanabilir."
+      }
+    ],
+    "banner": "NET ETKİ: GEÇİŞ KONTROL ALARMLARINDA %85 İLE %93 ARASINDA AZALMA!\r\nBir plazada veya kampüste günde 500 yanlış alarm çalıyorsa, operatör bir süre sonra alarmları okumadan kapatmaya başlar. Ambient.ai ve Genetec entegrasyonu, bu 500 alarmın 450'sini yapay zekayla doğrulayıp otomatik çözerek operatörün hayatını kurtarır!",
+    "notes": "Ambient.ai teknik notumuzda vurgulandığı üzere, kurumsal tesislerin en büyük operasyonel kabuslarından biri 'Door Forced Open' (Kapı Zorlandı) veya 'Door Held Open' (Kapı Açık Kaldı) alarmlarıdır.\r\nBüyük bir genel müdürlük binasında veya fabrikada günde 300 ila 1000 arasında kapı alarmı çalar. Bunların %95'i kuryenin kapıyı tutması veya çalışanın kartı unutup arkadaşının arkasından geçmesi gibi masum olaylardır. Ancak operatör her seferinde kamerayı açıp bakmak zorundadır. Bir süre sonra alarm yorgunluğu başlar.\r\nAmbient.ai entegrasyonu, bu sahte alarmları %85 ila %93 oranında otomatik olarak doğrular ve kapatır. Operatörün önüne sadece gerçekten silahlı biri veya yetkisiz zorlama varsa alarm düşer."
+  },
+  {
+    "slideNumber": 10,
+    "layout": "three_cards",
+    "category": "Depolama & Altyapı",
+    "title": "Depolama Maliyetlerini Optimize Eden Esnek ve Hibrit Mimari",
+    "subtitle": "Sunucu bazında ayarlanabilir kayıt kalitesi ve çok kademeli (Multi-Tier) depolama seçenekleri.",
+    "cards": [
+      {
+        "title": "Esnek Arşivleyici (Flexible Archiving)",
+        "badge": "AKILLI YEDEKLİLİK",
+        "accent": "CYAN",
+        "body": "Sunucu Bazında Bağımsız Kayıt Kalitesi\r\n\r\n• Ana sunucuda 4K/30 FPS yüksek kaliteli kayıt yaparken; yedek (failover) sunucuda daha düşük çözünürlük veya FPS tanımlayabilme.\r\n• Arıza anında yedek sunucu devreye girdiğinde depolama maliyetini minimumda tutar.\r\n• Ekstra donanım ve disk yatırımı (Auxiliary Archiver) zorunluluğunu ortadan kaldırır.\r\n• Altyapı mimarisini sadeleştirir ve donanım bütçesini %30'a varan oranda düşürür."
+      },
+      {
+        "title": "Çok Kademeli (Multi-Tier) Hibrit Bulut",
+        "badge": "HİBRİT DEPOLAMA",
+        "accent": "TEAL",
+        "body": "Yerel Disk ile Bulut Arasında Mükemmel Denge\r\n\r\n• Performans Kademesi (Yerel Disk): İlk 7-30 gün için yerel sunucularda anlık, gecikmesiz yüksek çözünürlüklü izleme.\r\n• Uzun Vadeli Saklama (Genetec Cloud Storage): Yasal regülasyonlar (KVKK, bankacılık vb.) gereği 1-3 yıl saklanması gereken kayıtlar otomatik olarak bulut arşivine aktarılır.\r\n• İndeksleme Bulutta Korunur: Operatör geçmiş kaydı ararken yerel diskteymiş gibi doğrudan Security Desk'ten izler."
+      },
+      {
+        "title": "Kesintisiz Failover Mimarisi",
+        "badge": "KESİNTİSİZ ÇALIŞMA",
+        "accent": "GREEN",
+        "body": "Yüksek Erişilebilirlik ve Sıfır Veri Kaybı\r\n\r\n• Directory ve Archiver rollerinde tam otomatik yük devretme (Failover).\r\n• Bir sunucu donanım arızası yaşadığında yedek sunucu saniyeler içinde devreye girer.\r\n• Canlı izleme ve kayıt akışı kesintiye uğramaz.\r\n• Edge Recording & Trickling: Ağ kesilirse kamera kendi üzerindeki SD karta kaydeder; ağ geldiğinde kayıtlar sunucuya otomatik senkronize edilir."
+      }
+    ],
+    "notes": "IT ve finans yöneticilerinin en büyük dertlerinden biri depolama maliyetleridir. 4K kameralar yaygınlaştıkça ve yasal saklama süreleri 1 yıla çıktıkça terabaytlar yetersiz kalıyor.\r\nGenetec 2025 teknik notlarında yer alan iki kritik yenilik sunuyor:\r\nBirincisi Esnek Arşivleme (Flexible Archiving): Yedek sunucularınız için pahalı devasa SAN/NAS depolamalar almanıza gerek yok; yedek sunucunun kayıt kalitesini optimize edebilirsiniz.\r\nİkincisi Çok Kademeli Hibrit Bulut (Multi-Tier Cloud Storage): İlk 15 günü yerelde tutup, 1 yıllık arşivleri bulutta çok daha düşük maliyetli saklama alanlarına otomatik aktarırsınız. Operatör ise nerede kayıtlı olduğunu düşünmeden Security Desk üzerinden tek tıkla arama yapar."
+  },
+  {
+    "slideNumber": 11,
+    "layout": "four_cards",
+    "category": "Hukuk & Denetim",
+    "title": "USB ve DVD ile Video Paylaşma Riskine Son: Genetec Clearance™",
+    "subtitle": "Dijital delil yönetimini merkezi, güvenli ve denetlenebilir bir bulut iş akışına taşıyın.",
+    "cards": [
+      {
+        "title": "1. Resmi Talep & Onay Akışı",
+        "badge": "MERKEZİ TALEP",
+        "accent": "CYAN",
+        "body": "• Emniyet birimleri, hukuk bürosu veya departman müdürlerinden gelen video talepleri sistem üzerinden resmi iş akışına girer.\r\n• Yetkili yönetici inceleyip onaylamadan hiçbir görüntü dışarı çıkamaz.\r\n• Manuel e-posta veya telefonla görüntü isteme karmaşası son bulur."
+      },
+      {
+        "title": "2. Yapay Zekalı Yüz Maskeleme",
+        "badge": "KVKK/GDPR",
+        "accent": "TEAL",
+        "body": "• Dahili yüz algılama analitiği (Redaction) ile olayla ilgisi olmayan masum kişilerin yüzleri tek tıkla bulanıklaştırılır.\r\n• KVKK ve GDPR veri koruma kanunlarına tam uyum sağlanır.\r\n• Saatler süren manuel montaj ve video sansürleme işi dakikalara iner."
+      },
+      {
+        "title": "3. Kodeksiz Tarayıcı Oynatımı",
+        "badge": "KOLAY ERİŞİM",
+        "accent": "GREEN",
+        "body": "• Videoyu paylaştığınız savcı, avukat veya yönetici özel bir program ya da kodek yüklemek zorunda kalmaz.\r\n• Güvenli web bağlantısı üzerinden doğrudan Google Chrome, Edge vb. tarayıcılarda izler.\r\n• Dosya boyutu sınırı olmaksızın gigabaytlarca görüntü saniyeler içinde incelenir."
+      },
+      {
+        "title": "4. Değiştirilemez Delil Zinciri",
+        "badge": "TAM DENETİM İZİ",
+        "accent": "GOLD",
+        "body": "• Videonun kim tarafından talep edildiği, ne zaman onaylandığı ve kimlerin izlediği AES-256 şifreli loglanır.\r\n• Mahkemelerde ve denetimlerde %100 hukuki geçerliliğe sahip 'Chain of Custody' delil zinciri.\r\n• USB belleklerin kaybolması veya sızdırılması riskini sıfırlar."
+      }
+    ],
+    "notes": "Kurumsal tesislerde meydana gelen bir kaza, hırsızlık veya iş güvenliği olayında görüntülerin nasıl paylaşıldığını bir düşünün: Genelde güvenlik görevlisi videoyu bir USB belleğe atar, müdüre götürür, o avukata gönderir.\r\nBu yöntem hem devasa bir KVKK ihlali cezası riski taşır (çünkü videodaki diğer kişilerin yüzü açıktır), hem de USB belleğin kaybolması veya sosyal medyaya sızması kurumun itibarını yok eder.\r\nGenetec Clearance, doğrudan Security Center ile bütünleşik bulut tabanlı bir dijital delil yönetim sistemidir. Talepler onaylanır, yapay zeka masum insanların yüzlerini tek tıkla maskeler ve avukata güvenli bir web linki gider. Kimse flash bellekle uğraşmaz, her tıklama denetim altına alınır."
+  },
+  {
+    "slideNumber": 12,
+    "layout": "four_cards",
+    "category": "Siber Savunma & Gizlilik",
+    "title": "Dünyanın En Siber Güvenli Video Yönetim Sistemi",
+    "subtitle": "Security by Design: Her 10 kameradan 7'sinin yazılımı eski! Genetec ile zafiyetleri proaktif kapatın.",
+    "cards": [
+      {
+        "title": "Privacy Protector™ (Gizleme)",
+        "badge": "CANLI KVKK GİZLEME",
+        "accent": "CYAN",
+        "body": "• Canlı kamera akışlarında insanları gerçek zamanlı olarak pikselleştirir veya siluet haline getirir.\r\n• Güvenlik görevlileri izlerken kimsenin özel hayatı ifşa olmaz.\r\n• Acil bir olay veya tehdit anında yalnızca çift yetkili kullanıcı tek tıkla orijinal yayına dönebilir.\r\n• Orijinal kayıt şifreli ayrı bir katmanda saklanır."
+      },
+      {
+        "title": "GUS & Firmware Vault",
+        "badge": "OTOMATİK BAKIM",
+        "accent": "TEAL",
+        "body": "• Genetec Update Service (GUS): Sistemdeki tüm yazılım güncellemelerini ve kritik yamaları otomatik bildirir.\r\n• Firmware Vault: Yüzlerce kameranın üretici yazılımını (firmware) tek merkezden topluca ve zamanlanmış günceller.\r\n• Şifre Yöneticisi: Kameraların fabrika varsayılan şifrelerini otomatik değiştirir ve periyodik rotasyona tabi tutar."
+      },
+      {
+        "title": "Sistem Monitörü (SAM)",
+        "badge": "PROAKTİF SAĞLIK",
+        "accent": "GOLD",
+        "body": "• System Availability Monitor (SAM): Donanım sağlığı, MTBF/MTTR oranları ve çevrimdışı cihazları anlık takip eder.\r\n• Sistem Güvenlik Skoru (Security Score): Sisteminizdeki açık portları, zayıf şifreleri ve eski yazılımları denetleyip puanlar.\r\n• Zafiyetleri hackerlardan önce tespit edip IT ekibine aksiyon önerir."
+      },
+      {
+        "title": "Askeri Düzeyde Şifreleme",
+        "badge": "UÇTAN UCA GÜVENLİK",
+        "accent": "GREEN",
+        "body": "• Kamera ile sunucu arasında HTTPS, RTSP over TLS ve SRTP şifreli iletişim.\r\n• Kaydedilen videolarda ve veri tabanında AES-256 blok şifreleme.\r\n• Videolara sahtecilik ve tahrifatı önleyen SHA-256 dijital filigran (watermarking).\r\n• Active Directory, ADFS ve SAML 2.0 çok faktörlü kimlik doğrulama."
+      }
+    ],
+    "notes": "IT ve Siber Güvenlik (CISO) liderlerinin en çok korktuğu şey, güvenlik kameralarının şirketin ana ağına bir truva atı olmasıdır.\r\nGenetec, siber güvenliği bir sonradan ekleme değil, mimarinin temeli (Security by Design) olarak ele alır.\r\nİki büyük yeteneğimizi özellikle vurgulamak isterim:\r\nBirincisi Privacy Protector: Canlı yayında insanları otomatik siluet yapar. Böylece izleme yapan personelin çalışanları gözetlemesi engellenir; ancak bir alarm anında yetkili şifresini girip anında görüntüyü açar.\r\nİkincisi Firmware Vault ve Şifre Yöneticisi: Yüzlerce kameranın şifresini ve yazılımını tek tek gezmeden tek bir tuşla güvenli versiyonlara güncellersiniz."
+  },
+  {
+    "slideNumber": 13,
+    "layout": "five_steps_banner",
+    "category": "Servis & Bakım Kolaylığı",
+    "title": "Arızalanan Kamerayı Değiştirmek Artık Sadece 5 Dakika",
+    "subtitle": "Security Center 5.12.2 Camera Unit Replacement aracı ile sıfır insan hatası ve minimum duruş.",
+    "steps": [
+      { "step": "1", "title": "Eski Kamerayı Seç", "body": "Arızalanan veya yenilenecek olan eski kamerayı listeden işaretleyin. Sistem ayarları hafızaya alır." },
+      { "step": "2", "title": "Yeni Kamerayı Belirle", "body": "Ağa yeni takılan fiziksel kamerayı seçin. IP ve model otomatik doğrulanır." },
+      { "step": "3", "title": "Ayarları Aktar", "body": "Kayıt çözünürlüğü, fps, arşivler ve şifreleme ayarları yeni cihaza otomatik kopyalanır." },
+      { "step": "4", "title": "İlişkileri Yeniden Bağla", "body": "Harita konumları, kapı eşleşmeleri ve olay kuralları (Event-to-Action) yeni kameraya devredilir." },
+      { "step": "5", "title": "Onayla ve Bitir", "body": "Farklı marka ve model kameralar arasında dahi uyumlu ayarlar akıllıca eşleştirilerek süreç biter." }
+    ],
+    "banner": "MANUEL DEĞİŞİM: 2-3 SAAT & İNSAN HATASI RİSKİ  VS.  GENETEC İLE 5 DAKİKA\r\nGeleneksel sistemlerde bir kamerayı değiştirdiğinizde o kameraya bağlı onlarca alarm kuralı, harita ikonu ve kayıt programı bozulur. Teknisyenin her şeyi elle yeniden tanımlaması gerekir. Genetec 5.12.2 Unit Replacement aracı, farklı marka kameralar arasında dahi tüm ilişkileri 5 adımda eksiksiz taşır.",
+    "notes": "Tesis yöneticileri ve IT destek ekipleri çok iyi bilir: Yıldırım düşmesi, voltaj dalgalanması veya arıza sebebiyle bir kameranın yanması sık yaşanan bir durumdur.\r\nAncak kamerayı fiziksel olarak yenisiyle değiştirmek işin sadece yüzde 10'udur. Asıl kabus, o kameranın çözünürlük ayarlarını, kayıt planını, haritadaki yerini, o kameraya bağlı yangın alarmı veya kapı açılma senaryolarını tek tek baştan yapılandırmaktır. Çoğu zaman bir ayar unutulur ve sistem arıza verir.\r\nSecurity Center 5.12.2 ile gelen Unit Replacement aracı, bu süreci tamamen otomatikleştirir. Eski kamerayı seçip yenisini gösterirsiniz; tüm kurallar saniyeler içinde yeni cihaza aktarılır. Marka farklı olsa bile uyumlu ayarları akıllıca taşır."
+  },
+  {
+    "slideNumber": 14,
+    "layout": "three_cards",
+    "category": "İş Zekası & Raporlama",
+    "title": "Güvenlik Verisini Yönetimsel İçgörüye Dönüştürün: Dynamic Reporting",
+    "subtitle": "Güvenlik, IT ve Tesis yönetimi için tek ekranda esnek, görsel ve otomatik raporlama gücü.",
+    "cards": [
+      {
+        "title": "Yeni Nesil Hibrit Rapor Görünümü",
+        "badge": "GÖRSEL DENETİM",
+        "accent": "CYAN",
+        "body": "Tablo ile Video Kaydını Buluşturan Arayüz\r\n\r\n• Geleneksel kuru excel benzeri listelerin aksine, ekranın solunda olay listesi, sağında ise tıklanan olayın video karesi anında açılır.\r\n• Rapor içinde arama yaparken video karelerini tek tıkla canlı veya geriye dönük izleme.\r\n• Araştırma ve doğrulama süresini minimuma indirir."
+      },
+      {
+        "title": "Bütünleşik Çapraz Sorgulama",
+        "badge": "ÇAPRAZ KORELASYON",
+        "accent": "TEAL",
+        "body": "Tüm Güvenlik Varlıklarını Tek Raporda Birleştirin\r\n\r\n• Video hareket arşivi, kartlı geçiş logları, plaka okumaları ve yangın alarmlarını çapraz filtreleyin.\r\n• 'Kart okutuldu ama kamera hareketi var mı?' sorgusuyla kart kopyalama veya yetkisiz geçiş tespiti.\r\n• IT Raporları: Cihaz bağlantı geçmişi, IP ayarları ve bant genişliği tüketim analizleri."
+      },
+      {
+        "title": "Otomatik Zamanlanmış Dağıtım",
+        "badge": "OTOMATİK İLETİM",
+        "accent": "GREEN",
+        "body": "Manuel Rapor Hazırlama Yükünü Sıfırlayın\r\n\r\n• Günlük olay özetleri, haftalık geçiş istatistikleri veya cihaz çevrimdışı raporlarını zamanlayın.\r\n• Belirlenen yöneticilere her sabah saat 08:00'de otomatik PDF veya Excel olarak e-postalansın.\r\n• Üst yönetime sunulacak periyodik güvenlik ve verimlilik raporlarını tamamen otomatikleştirin."
+      }
+    ],
+    "notes": "Güvenlik yöneticilerinin en çok zamanını alan işlerden biri de üst yönetime veya diğer birimlere periyodik rapor sunmaktır.\r\nGenetec Dynamic Reporting, geleneksel VMS'lerin çok ötesinde hibrit bir raporlama motoru sunar. Rapor satırına tıkladığınız anda o olayın videosu yan taraftaki pencerede oynar. Başka bir ekrana geçmeniz gerekmez.\r\nAyrıca video, geçiş kontrol ve plaka tanıma verilerini çapraz sorgulayabilirsiniz. Örneğin 'Mesai saatleri dışında 3. kat yangın kapısından kim geçti ve kamera kaydı nedir?' sorusunun cevabını tek bir tıkla alabilir, bunu her pazartesi sabahı genel müdüre otomatik PDF raporu olarak gidecek şekilde planlayabilirsiniz."
+  },
+  {
+    "slideNumber": 15,
+    "layout": "three_cards",
+    "category": "Ölçeklenebilirlik & Kampüs",
+    "title": "2.500 Lokasyon ve 300.000+ Cihaz Tek Merkezden: Genetec Federation™",
+    "subtitle": "Dağıtık tesisleri, bölge ofislerini ve şubeleri yerel bağımsızlıklarını koruyarak tek merkezde toplayın.",
+    "cards": [
+      {
+        "title": "Yerel Özerklik (Local Autonomy)",
+        "badge": "YEREL GÜVENLİK",
+        "accent": "CYAN",
+        "body": "Ağ Kesilse Bile Kesintisiz Çalışma\r\n\r\n• Her fabrika, şube veya bölge kampüsü kendi bağımsız Security Center sistemine sahiptir.\r\n• Merkez ile internet bağlantısı kopsa dahi yerel kayıt, kartlı geçiş ve güvenlik operasyonu yüzde yüz çalışmaya devam eder.\r\n• Yerel sahalar kendi yetki sınırları içinde bağımsız karar alır."
+      },
+      {
+        "title": "Merkezi Komuta & Küresel Görünüm",
+        "badge": "MERKEZİ YÖNETİM",
+        "accent": "TEAL",
+        "body": "Tek Ekranda 2.500 Lokasyon Yönetimi\r\n\r\n• Genel merkez kontrol odası, 2.500 uzak sahayı ve 300.000'den fazla kamerayı tek bir harita üzerinde izler.\r\n• Tüm lokasyonların alarmları, kart sahipleri ve canlı görüntüleri merkezi olarak denetlenir.\r\n• Mesai dışı saatlerde yerel güvenlik ihtiyacını azaltarak merkezi uzaktan izleme ile maliyet tasarrufu sağlar."
+      },
+      {
+        "title": "Kamu Güvenliği ve Paydaş İş Birliği",
+        "badge": "KAMU İŞ BİRLİĞİ",
+        "accent": "GOLD",
+        "body": "Emniyet ve Acil Durum Ekipleriyle Güvenli Paylaşım\r\n\r\n• Acil durumlarda seçili dış çevre kameralarının canlı erişimi yerel emniyet müdürlüğü veya itfaiye ile güvenli paylaşılabilir.\r\n• Paylaşım sırasında kurumsal gizlilik ve iç kameralar tamamen korunur.\r\n• Şehir güvenliği ve kritik altyapı projelerinde kamu standartlarına tam uyum."
+      }
+    ],
+    "notes": "Federation, Genetec'i küresel ölçekte açık ara 1 numara yapan en güçlü mimari özelliktir.\r\nEğer birden fazla fabrikanız, perakende mağazanız, lojistik deponuz veya bölge ofisiniz varsa iki seçenekle karşılaşırsınız: Ya her yere bağımsız sistemler kurup kör noktalar oluşturursunuz, ya da hepsini tek bir merkeze bağlayıp internet kesildiğinde tüm şubeleri savunmasız bırakırsınız.\r\nGenetec Federation bu ikilemi ortadan kaldırır. Her saha yerel olarak bağımsız çalışır (Local Autonomy); internet kopsa bile kayıt durmaz. Ancak genel merkeziniz tek bir tıkla 2.500 şubenin kamerasını tek ekranda izleyebilir. Gece vardiyasında şubelerdeki güvenlik personelini azaltıp her yeri merkezden izleyerek milyonlarca liralık operasyonel tasarruf sağlarsınız."
+  },
+  {
+    "slideNumber": 16,
+    "layout": "four_cards",
+    "category": "Başarı Hikayeleri",
+    "title": "En Zorlu ve Kritik Ortamlarda Kanıtlanmış Güven",
+    "subtitle": "Dünya çapında 50.000'den fazla sistem ve 3.5 milyondan fazla kamera Genetec ile korunuyor.",
+    "cards": [
+      {
+        "title": "Dubai Havalimanı",
+        "badge": "HAVALİMANI & ULAŞIM",
+        "accent": "CYAN",
+        "body": "Dünyanın En Yoğun Havalimanı\r\n\r\n• On binlerce kamera ve milyonlarca yolcu akışı tek merkezden yönetiliyor.\r\n• Sonuç: Kesintisiz durumsal farkındalık, bagaj ve yolcu akışında operasyonel hız, sıfır duruş süresi."
+      },
+      {
+        "title": "Starbucks Global",
+        "badge": "PERAKENDE & ZİNCİR",
+        "accent": "TEAL",
+        "body": "Yüzlerce Mağazada Merkezi Yönetim\r\n\r\n• Mağazalardaki mevcut kameralar ve kayıt cihazları korunarak sisteme entegre edildi.\r\n• Sonuç: Standart konfigürasyon, merkezi denetim ve milyonlarca dolarlık donanım tasarrufu."
+      },
+      {
+        "title": "UMC Utrecht Hastanesi",
+        "badge": "SAĞLIK & KAMPÜS",
+        "accent": "GREEN",
+        "body": "Avrupa'nın Öncü Tıp Merkezi\r\n\r\n• 3 devasa hastane binasında personel, hasta ve acil servis güvenliği birleştirildi.\r\n• Sonuç: Olaylara anında müdahale, güvenli çalışma ortamı ve bebek/hasta kaçırma risklerinin sıfırlanması."
+      },
+      {
+        "title": "Cincinnati Emniyeti & ULM",
+        "badge": "KAMU & EĞİTİM",
+        "accent": "GOLD",
+        "body": "Şehir Güvenliği ve Üniversite\r\n\r\n• Mobil devriye araçlarından kameralara canlı erişim ve hızlı adli arşiv sorgulama.\r\n• Sonuç: Suç aydınlatma süresinde radikal hızlanma ve güvenli öğrenci kampüsleri."
+      }
+    ],
+    "notes": "Değerli konuklar, sizlere sunduğumuz Genetec çözümleri teorik vaatler değildir.\r\nDünyanın en yoğun yolcu trafiğine sahip Dubai Uluslararası Havalimanı'nın güvenliği Genetec Omnicast'e emanettir.\r\nStarbucks, yüzlerce mağazasındaki mevcut kameraları değiştirmeden Genetec ile merkezi olarak yöneterek devasa bir yatırım tasarrufu sağlamıştır.\r\nHollanda Utrecht Üniversite Hastanesi, bebek servislerinden yoğun bakıma kadar 3 yerleşkesini tek ekrandan korumaktadır.\r\nÖzetle; tesisiniz ne kadar karmaşık veya dağıtık olursa olsun, Genetec bu ölçekleri başarıyla yönettiğini dünya çapında ispatlamıştır."
+  },
+  {
+    "slideNumber": 17,
+    "layout": "two_columns_banner",
+    "category": "Paketler & Yatırım Modeli",
+    "title": "Ölçeğinize ve İhtiyacınıza Özel Esnek Paketler",
+    "subtitle": "İster tek bir bina, ister küresel bir kampüs; bütçenize göre kalıcı veya abonelik bazlı seçenekler.",
+    "columns": [
+      {
+        "title": "STANDARD PAKET (50 Kameraya Kadar)",
+        "badge": "ORTA ÖLÇEK",
+        "accent": "CYAN",
+        "body": "Büyümekte Olan ve Orta Ölçekli Tesisler İçin Maliyet Odaklı Güç\r\n\r\n• 50 Kameraya Kadar Destek & 1 Arşiv Sunucusu\r\n• 5 Eşzamanlı İstemci Bağlantısı (Security Desk, Web ve Mobil)\r\n• GPU Donanım Hızlandırmalı Video Çözme\r\n• H.264, H.265 ve AV1 Yüksek Verimli Video Desteği\r\n• AES-128/256 Tam Şifreleme ve Harita Yönetimi\r\n• Küçük ve orta ölçekli binalar, fabrikalar ve okullar için ideal başlangıç."
+      },
+      {
+        "title": "ENTERPRISE PAKET (Sınırsız Ölçek)",
+        "badge": "KURUMSAL ÖLÇEK",
+        "accent": "TEAL",
+        "body": "Büyük Kampüsler, Çoklu Lokasyonlar ve Kritik Altyapılar\r\n\r\n• Sınırsız Kamera, Sınırsız Sunucu ve Sınırsız Kullanıcı Bağlantısı\r\n• Kesintisiz Failover Directory & Failover Archiver Desteği\r\n• Dinamik & ESRI ArcGIS Haritalar ve Tehdit Seviyesi Yönetimi\r\n• Federation™ Desteği ile 2.500 Lokasyonu Tek Merkezde Birleştirme\r\n• Otomatik Kamera Güncelleme, SAM ve Gelişmiş Kimlik Doğrulama (ADFS/SAML)\r\n• Multi-Tier Hibrit Bulut Depolama Desteği."
+      }
+    ],
+    "banner": "FİNANSMAN ESNEKLİĞİ: KALICI LİSANS VEYA YILLIK ABONELİK (SUBSCRIPTION)\r\nİster klasik kalıcı lisans (Perpetual - CAPEX) satın alarak ömür boyu sahip olun, isterseniz yıllık abonelik (Subscription - OPEX) modeliyle ilk yatırım maliyetini sıfıra indirip en güncel sürümleri ve bulut hizmetlerini bütçenize göre esnetin.",
+    "notes": "Genetec, yatırımınızı ölçeğinize göre optimize edebilmeniz için net ve şeffaf paketler sunar.\r\n50 kameraya kadar tek binalı bir tesisiniz varsa Standard paket fazlasıyla yeterlidir; GPU hızlandırması, harita yönetimi ve üst düzey şifreleme dahildir.\r\nEğer yüzlerce kameranız, birden fazla binanız, yedek sunucu (failover) ihtiyacınız veya Active Directory entegrasyonunuz varsa Enterprise paket sınırsız esneklik sağlar.\r\nÜstelik bütçe modelinize göre ister kalıcı lisans satın alabilir, isterseniz yıllık abonelikle OPEX bütçesinden ilerleyebilirsiniz."
+  },
+  {
+    "slideNumber": 18,
+    "layout": "closing",
+    "category": "İş Ortaklığı & Eylem Planı",
+    "title": "Tesisinizin Güvenlik Geleceğini Birlikte İnşa Edelim",
+    "subtitle": "MRYTECH uzman mühendisliği ve Genetec Certified partner güvencesiyle yanınızdayız.",
+    "steps": [
+      {
+        "title": "1. Ücretsiz Keşif & Analiz",
+        "badge": "ADIM 1",
+        "accent": "CYAN",
+        "body": "• Tesisinizdeki mevcut kameralar, kayıt cihazları, ağ ve sunucu altyapısının yerinde incelenmesi.\r\n• Mevcut donanımların hangilerinin korunabileceğinin analizi (Yatırım Koruma).\r\n• Güvenlik riskleri ve darboğaz raporu."
+      },
+      {
+        "title": "2. Canlı Demo & PoC Çalışması",
+        "badge": "ADIM 2",
+        "accent": "TEAL",
+        "body": "• Kendi tesisinizdeki kameralarla veya demo merkezimizde birebir canlı test imkanı.\r\n• Visual Tracking, Ambient.ai sahte alarm testi ve dinamik harita deneyimi.\r\n• Operatör ve IT ekibinizin kullanıcı deneyimini bizzat test etmesi."
+      },
+      {
+        "title": "3. Mimari Tasarım & ROI Raporu",
+        "badge": "ADIM 3",
+        "accent": "GREEN",
+        "body": "• Kurumunuza en uygun sunucu, depolama ve lisans paketlerinin projelendirilmesi.\r\n• Toplam Sahip Olma Maliyeti (TCO) ve yatırım geri dönüş (ROI) hesaplaması.\r\n• Anahtar teslim kurulum ve 7/24 yerel bakım desteği."
+      }
+    ],
+    "contactBox": {
+      "header": "MRYTECH BİLGİ TEKNOLOJİLERİ  |  GENETEC YETKİLİ ÇÖZÜM ORTAĞI",
+      "text": "Geleceğe hazır, siber güvenli ve proaktif video güvenlik mimarinizi planlamak için ilk adımı atalım.\r\nWeb: www.mrytech.com   |   E-posta: info@mrytech.com   |   İletişim: +90 (212) 000 00 00\r\n\r\nZaman ayırdığınız için teşekkür ederiz. Sorularınızı yanıtlamaktan memnuniyet duyarız."
+    },
+    "notes": "Değerli yöneticiler, sunumumuzu dinlediğiniz için MRYTECH ailesi olarak çok teşekkür ederiz.\r\nBizim sizlere önerimiz, bu sürece hemen yarın tesisinizde gerçekleştireceğimiz bir keşif çalışmasıyla başlamaktır. Mevcut kameralarınızın hangilerini koruyabileceğimizi tespit edip, ardından kendi kameralarınız üzerinde 1 haftalık bir canlı demo (PoC) kuralım. Farkı kendi gözlerinizle görün.\r\nŞimdi mevcut altyapınızla ilgili aklınıza takılan soruları yanıtlamaktan memnuniyet duyarız."
+  }
+]

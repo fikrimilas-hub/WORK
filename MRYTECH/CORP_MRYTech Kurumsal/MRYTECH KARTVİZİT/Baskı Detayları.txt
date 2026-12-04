@@ -1,0 +1,46 @@
+1. Matbaa Teknik Şartnamesi ve Üretim Parametreleri
+Matbaaya doğrudan iletilebilecek teknik şartname ve malzeme parametreleri:
+
+Net Kesim Ebadı (Trim Size): 85 x 55 mm.
+
+Taşma Paylı Ebat (Bleed Size): 89 x 59 mm (Dört kenardan +2 mm taşma payı içerir).
+
+Güvenli Alan (Safe Zone): Kesim çizgisinden içeriye doğru 3.5 mm (Tüm kritik metin ve logolar 78 x 48 mm alanı içerisindedir).
+
+Kağıt Cinsi & Gramaj: 700 gr/m² Çift Kat Sıvamalı (Duplex / Multiloft) Mat Kuşe.
+
+Kart kalınlığı yaklaşık 0.85 – 0.90 mm olup bükülmez, tok ve sert bir gövde sağlar.
+
+Yüzey Kaplama (Laminasyon): Çift yüz Soft-Touch (Kadife) Mat Selefon.
+
+Parmak izi tutmaz, ipeksi bir doku kazandırır ve koyu zemin çizilmelerini önler.
+
+Özel İşçilik (Finishing): Arka yüz MRYTECH ana logosuna (kamera lensi ve "MRYTECH" metni) 3D Kabartma Lak (Raised Spot UV / Scodix – 35-40 mikron).
+
+Ön yüze çöküntü izi bırakmadan mat zemin üzerinde parlak ve dokunsal bir yükseklik oluşturur.
+
+Baskı Renk Profili: CMYK (ISO Coated v2 / FOGRA39).
+
+MRYTECH Derin Gece Mavisi (Arka Zemin): C:86 M:49 Y:0 K:75
+
+
+Siber Elektrik Mavi: C:100 M:60 Y:0 K:0
+
+
+Cyan Veri Akışı: C:100 M:18 Y:0 K:0
+
+
+Kurumsal Gri Metin: C:38 M:20 Y:0 K:50
+
+
+Baskı Öncesi Hazırlık: Tüm fontlar vektöre çevrilmeli (Create Outlines) ve dosyalar PDF/X-1a:2001 formatında işlenmelidir.
+
+
+2. Ön Yüz Baskı Dosyası (MRYTECH_Kartvizit_OnYuz_Baski.svg)
+İri MRYTECH açık zemin logosu, 12 pt yönetici unvan hiyerarşisi, resmi şirket adresi ve 20x20 mm boyutunda taranabilir canlı vCard QR modülü içerir.
+
+3. Arka Yüz Baskı Dosyası (MRYTECH_Kartvizit_ArkaYuz_Baski.svg)
+Büyütülmüş MRYTECH koyu zemin logosu, genişletilmiş alt dock paneli ve eşit dengede konumlandırılmış Genetec ile VIVOTEK (A Delta Group Company) logolarını içerir.
+
+4. 3D Kabartma Lak Maskesi Filmi (MRYTECH_Kartvizit_Lak_Filmi.svg)
+Arka yüzdeki MRYTECH ana logosu ile birebir aynı koordinatlarda (translate(165, 58) scale(1.18)), %100 K Siyah renkte ve sıfır ofset ile kalıba pozlanacak şekilde hazırlanmıştır.

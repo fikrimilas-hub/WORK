@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-21",
+  "runner": ".agents/skills/quality-gate-runner/scripts/run_quality_gates.ps1",
+  "policy": {
+    "reportOnlyExecutedChecks": true,
+    "neverFabricatePass": true,
+    "requireBackupBeforeModify": true,
+    "ruleFileMaxBytes": 24000
+  },
+  "gates": [
+    {
+      "id": "rule-size-cap",
+      "category": "governance",
+      "required": true,
+      "description": "Verify AGENTS.md and global GEMINI.md stay below Antigravity's 24,000-byte per-file cap."
+    },
+    {
+      "id": "skill-frontmatter",
+      "category": "governance",
+      "required": true,
+      "description": "Verify every .agents/skills/*/SKILL.md contains valid YAML frontmatter with name and description."
+    },
+    {
+      "id": "json-syntax",
+      "category": "syntax",
+      "required": true,
+      "description": "Parse all JSON files under .antigravity/ and optional TargetPath."
+    },
+    {
+      "id": "secret-scan",
+      "category": "security",
+      "required": true,
+      "description": "Scan configuration, skills, templates, docs, and target code for common API key and private key patterns."
+    },
+    {
+      "id": "language-syntax",
+      "category": "syntax",
+      "required": false,
+      "description": "Run Python (py_compile), Node.js (node --check), and PowerShell AST parser checks when matching files exist."
+    },
+    {
+      "id": "project-tests-and-lint",
+      "category": "testing",
+      "required": false,
+      "description": "Run project-native linter, unit tests, integration tests, and build commands when defined by the target project."
+    },
+    {
+      "id": "git-diff-and-review",
+      "category": "review",
+      "required": true,
+      "description": "Inspect git status/diff to ensure scope discipline; apply fast-review or panel-majority-vote on critical changes."
+    }
+  ]
+}

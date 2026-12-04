@@ -1,0 +1,56 @@
+{
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/.agents/cache/**": true,
+    "**/node_modules/**": true,
+    "**/.venv/**": true,
+    "**/env/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/.next/**": true,
+    "**/coverage/**": true,
+    "**/*.log": true,
+    "**/.tmp_*/**": true,
+    "**/WhatsApp Backups/**": true,
+    "**/.opencastle/cache/**": true,
+    "**/.opencastle/worktrees/**": true,
+    "**/.opencastle/runs/**": true,
+    "**/.opencastle/logs/**": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/build": true,
+    "**/.venv": true,
+    "**/*.min.js": true,
+    "**/.git": true,
+    "**/.tmp_*": true,
+    "**/WhatsApp Backups": true,
+    "**/.opencastle/cache/**": true,
+    "**/.opencastle/worktrees/**": true,
+    "**/.opencastle/runs/**": true,
+    "**/.opencastle/logs/**": true
+  },
+  "telemetry.telemetryLevel": "off",
+  "git.autofetch": false,
+  "files.autoSave": "onFocusChange",
+  "editor.inlayHints.enabled": "offUnlessPressed",
+  "webhint.configuration": {
+    "hints": {
+      "no-inline-styles": "off"
+    }
+  },
+  "antigravity.security.developmentMode": "review-driven",
+  "antigravity.security.commandExecutionPolicy": {
+    "requestReviewCommands": [
+      "sudo",
+      "ssh",
+      "rm -rf",
+      "az",
+      "ansible-playbook",
+      "docker run",
+      "git push --force"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="16dp" />
+    <!-- %80 şeffaf / %20 opak füme cam zemin (#330B0E14) -->
+    <solid android:color="#330B0E14" />
+    <!-- İnce zarif Alfa Kırmızısı kenar çizgisi (#80C8102E) -->
+    <stroke
+        android:width="1.2dp"
+        android:color="#80C8102E" />
+</shape>

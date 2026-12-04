@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 590" width="89mm" height="59mm">
+  <!-- Beyaz Fon (Baskısız / Laksız Zemin) -->
+  <rect x="0" y="0" width="890" height="590" fill="#FFFFFF"/>
+
+  <!-- ================= KABARTILACAK ALANLAR (%100 K SİYAH) ================= -->
+  <!-- Arka yüz MRYTECH logosuyla 1:1 çakışan koordinatlar -->
+  <g transform="translate(165, 58) scale(1.18)">
+    <!-- Kamera Lensi ve Devre Hatları -->
+    <g>
+      <line x1="10" y1="36" x2="42" y2="36" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="10" cy="36" r="7" fill="#000000"/>
+      <circle cx="10" cy="36" r="3" fill="#FFFFFF"/>
+      <line x1="10" y1="64" x2="42" y2="64" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="10" cy="64" r="7" fill="#000000"/>
+      <circle cx="10" cy="36" r="3" fill="#FFFFFF"/>
+      <circle cx="62" cy="50" r="44" stroke="#000000" stroke-width="5.5" stroke-dasharray="205 28" stroke-linecap="round" fill="none"/>
+      <path d="M 62 14 A 36 36 0 0 1 98 50 L 74 50 A 12 12 0 0 0 62 38 Z" fill="#000000"/>
+      <path d="M 98 50 A 36 36 0 0 1 62 86 L 62 62 A 12 12 0 0 0 74 50 Z" fill="#000000"/>
+      <path d="M 62 86 A 36 36 0 0 1 26 50 L 50 50 A 12 12 0 0 0 62 62 Z" fill="#000000"/>
+      <circle cx="62" cy="50" r="8.5" fill="#000000"/>
+      <circle cx="62" cy="50" r="3.5" fill="#FFFFFF"/>
+    </g>
+    <!-- Logo Metni ("MRYTECH") -->
+    <g transform="translate(145, 0)">
+      <text x="0" y="66" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="-0.5" fill="#000000">
+        MRYTECH
+      </text>
+    </g>
+  </g>
+
+  <!-- ================= KESİM İMLERİ (HİZALAMA İÇİN) ================= -->
+  <g stroke="#000000" stroke-width="0.8">
+    <line x1="20" y1="0" x2="20" y2="14"/>
+    <line x1="0" y1="20" x2="14" y2="20"/>
+    <line x1="870" y1="0" x2="870" y2="14"/>
+    <line x1="890" y1="20" x2="876" y2="20"/>
+    <line x1="20" y1="590" x2="20" y2="576"/>
+    <line x1="0" y1="570" x2="14" y2="570"/>
+    <line x1="870" y1="590" x2="870" y2="576"/>
+    <line x1="890" y1="570" x2="876" y2="570"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alfa_red">#D40000</color>
+    <color name="glass_bg">#40111111</color>
+    <color name="glass_border">#55FFFFFF</color>
+    <color name="text_white">#F0F0F0</color>
+</resources>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wallpaper">
+
+    <!-- 1. Non-Intrusive Ambient Mist / Street Lamp Glow Layer -->
+    <com.mrytech.alfalauncher.AmbientEffectView
+        android:id="@+id/ambientEffect"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 2. Night Mode Tint Overlay (Far açıldığında veya 19:00-06:00 arası %28 karartma) -->
+    <View
+        android:id="@+id/nightModeOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#4707090D"
+        android:visibility="gone" />
+
+    <!-- 3. Sol Üst: Hava Durumu ve Konum Bilgisi (İstanbul • °C) -->
+    <LinearLayout
+        android:id="@+id/weatherPill"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginLeft="24dp"
+        android:background="@drawable/bg_info_pill"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp">
+
+        <TextView
+            android:id="@+id/tvWeatherIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌧️"
+            android:textSize="14sp"
+            android:layout_marginEnd="6dp"
+            android:layout_marginRight="6dp" />
+
+        <TextView
+            android:id="@+id/tvWeatherText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="İstanbul  17°C"
+            android:textColor="#F0F4F8"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.04" />
+    </LinearLayout>
+
+    <!-- 4. Sport Chronograph Analog Clock (Top-Right Corner) -->
+    <!-- Ekranın sağ üstünde tek başına görkemli durur -->
+    <com.mrytech.alfalauncher.AnalogClockView
+        android:id="@+id/analogClock"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginRight="18dp" />
+
+    <!-- 5. Sağ Üst Saatin Altında: Canlı Araç Durum Kartı (OBD / Sistem Akü Voltajı ve Sıcaklık) -->
+    <LinearLayout
+        android:id="@+id/vehicleStatusPill"
+        android:layout_width="240dp"
+        android:layout_height="36dp"
+        android:layout_below="@id/analogClock"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="18dp"
+        android:layout_marginRight="18dp"
+        android:background="@drawable/bg_info_pill"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="12dp">
+
+        <!-- Akü Voltajı -->
+        <TextView
+            android:id="@+id/tvVoltage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⚡ 12.6V"
+            android:textColor="#E0E6ED"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Ayırıcı ince çizgi -->
+        <View
+            android:layout_width="1dp"
+            android:layout_height="18dp"
+            android:background="#40FFFFFF" />
+
+        <!-- Sistem / Kokpit Sıcaklığı -->
+        <TextView
+            android:id="@+id/tvMcuTemp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="🌡️ 23°C"
+            android:textColor="#E0E6ED"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- 6. Bottom Center Horizontal Dock Bar (En alt ıslak taş zeminde) -->
+    <LinearLayout
+        android:id="@+id/dockBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="8dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- 1. Navigation Button -->
+        <Button
+            android:id="@+id/btnNavi"
+            android:layout_width="165dp"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/btn_glass"
+            android:drawableStart="@drawable/ic_dock_navi"
+            android:drawableLeft="@drawable/ic_dock_navi"
+            android:drawablePadding="10dp"
+            android:paddingStart="16dp"
+            android:paddingLeft="16dp"
+            android:paddingEnd="16dp"
+            android:paddingRight="16dp"
+            android:text="HARİTA"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 2. CarLink Button -->
+        <Button
+            android:id="@+id/btnCarLink"
+            android:layout_width="165dp"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/btn_glass"
+            android:drawableStart="@drawable/ic_dock_carlink"
+            android:drawableLeft="@drawable/ic_dock_carlink"
+            android:drawablePadding="10dp"
+            android:paddingStart="16dp"
+            android:paddingLeft="16dp"
+            android:paddingEnd="16dp"
+            android:paddingRight="16dp"
+            android:text="CARLINK"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 3. FM Radio Button -->
+        <Button
+            android:id="@+id/btnRadio"
+            android:layout_width="165dp"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/btn_glass"
+            android:drawableStart="@drawable/ic_dock_radio"
+            android:drawableLeft="@drawable/ic_dock_radio"
+            android:drawablePadding="10dp"
+            android:paddingStart="16dp"
+            android:paddingLeft="16dp"
+            android:paddingEnd="16dp"
+            android:paddingRight="16dp"
+            android:text="RADYO"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 4. All Apps Button -->
+        <Button
+            android:id="@+id/btnApps"
+            android:layout_width="165dp"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/btn_glass"
+            android:drawableStart="@drawable/ic_dock_apps"
+            android:drawableLeft="@drawable/ic_dock_apps"
+            android:drawablePadding="8dp"
+            android:paddingStart="12dp"
+            android:paddingLeft="12dp"
+            android:paddingEnd="12dp"
+            android:paddingRight="12dp"
+            android:text="UYGULAMALAR"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- 5. Settings Button -->
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="165dp"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/btn_glass"
+            android:drawableStart="@drawable/ic_dock_settings"
+            android:drawableLeft="@drawable/ic_dock_settings"
+            android:drawablePadding="10dp"
+            android:paddingStart="16dp"
+            android:paddingLeft="16dp"
+            android:paddingEnd="16dp"
+            android:paddingRight="16dp"
+            android:text="AYARLAR"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</RelativeLayout>

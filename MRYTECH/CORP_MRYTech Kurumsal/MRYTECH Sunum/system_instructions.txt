@@ -1,0 +1,50 @@
+MRYTECH BİLİŞİM TEKNOLOJİLERİ — ŞİRKET PROFİLİ VE SİSTEM BAĞLAMI (CONTEXT DOSYASI)
+1. Genel Bilgiler ve Şirket Kimliği
+Firma Adı: MRYTECH Bilişim Teknolojileri Sanayi ve Ticaret Limited Şirketi (MRYTECH Bilişim Teknolojileri)
+
+Kuruluş: Haziran 2025
+
+Sektör: Elektronik Güvenlik Sistemleri, Video Yönetim Sistemleri (VMS), Birleşik Güvenlik Platformları ve Bilişim Altyapıları
+
+Genel Müdür / Kurucu: Fikri Milas (Bilgisayar Mühendisi)
+
+İletişim: fikri@mrytech.com.tr | +90 532 206 98 58 | www.mrytech.com.tr
+
+2. Faaliyet Alanı ve Temel Yetkinlikler
+MRYTECH, kurumsal ölçekteki projelere uçtan uca elektronik güvenlik ve entegre yazılım-donanım mimarileri sunan yetkili distribütör ve teknoloji çözüm sağlayıcısıdır.
+
+Temel Uzmanlıklar:
+
+IP Video Gözetim Sistemleri (CCTV): Uç nokta kamera çözümleri, akıllı video analitiği (AI Analytics), termal ve özel ortam kameraları.
+
+Birleşik Güvenlik Mimarileri (Unified Security Platform): Video gözetim, geçiş kontrol (Access Control), plaka tanıma (ALPR/ANPR) ve alarm/izleme sistemlerinin tek bir açık mimari platform altında entegrasyonu.
+
+Kayıt ve Altyapı Donanımları: Kurumsal depolama, NVR mimarileri, sunucu boyutlandırma ve yüksek erişilebilirlikli ağ tasarımı.
+
+Saha ve Şartname Uyumluluğu: Kurumsal şartnameler (ör. kamu, havalimanı, havacılık, kritik tesisler) için marka-model eşleştirme, ürün mimarisi geliştirme ve teknik şartname danışmanlığı.
+
+3. Distribütörlükler ve Çözüm Ortaklıkları
+Genetec: Açık mimarili, dünya standardı birleşik güvenlik platformu (Unified IP Security Solutions / Security Center) distribütörlüğü.
+
+Vivotek: Uçtan uca IP kamera, NVR sistemleri, bulut tabanlı video izleme ve yapay zeka destekli çevre güvenlik ürünleri distribütörlüğü.
+
+4. Pazar Odağı ve Coğrafi Kapsam
+Türkiye Pazarı: Kamu kurumları, büyük ölçekli altyapı projeleri, kritik tesisler, üretim kompleksleri ve kurumsal entegratör kanalı.
+
+Orta Doğu ve Bölgesel Pazar: Orta Doğu pazarına yönelik stratejik donanım ve yazılım lisansı tedariği, lojistik koordinasyon ve uluslararası tedarik operasyonları.
+
+5. Vizyon ve Misyon
+Vizyon: Türkiye ve bölge coğrafyasında (Orta Doğu başta olmak üzere), kritik altyapıların ve kurumsal tesislerin güvenliğini en gelişmiş birleşik güvenlik teknolojileri ve güvenilir distribütörlük ağıyla modernize eden lider teknoloji partneri olmak.
+
+Misyon: Güvenlik alanındaki açık mimari standartlarını savunarak, kapalı ve tescilli (proprietary) sistemlerin getirdiği maliyet/esneklik kısıtlarını ortadan kaldırmak; mühendislik vizyonu ve hızlı tedarik gücüyle projelerde sürdürülebilir, ölçeklenebilir ve regülasyonlara tam uyumlu çözümler üretmek.
+
+6. Proje ve Çıktılarda Dikkate Alınacak Kurallar (Yapay Zeka Yönergeleri)
+Bu klasörde ve MRYTECH ile ilgili çalışmalarda yapay zeka şu ilkelere sadık kalmalıdır:
+
+Mühendislik ve Teknik Dil: İletişim dili yüzeysel satış vaatleri yerine teknik terminolojiye hakim, açık, net, çözüm odaklı ve kurumsal olmalıdır.
+
+Marka Konumlandırması: Genetec ve Vivotek markalarının distribütörlük kimliği, salt ürün satışı olarak değil; sistem tasarımı, lisanslama, doğru boyutlandırma ve proje entegrasyonu sağlayan bir yetkinlik merkezi olarak vurgulanmalıdır.
+
+Pazar Odaklılık: Teklif, e-posta, tanıtım veya operasyonel planlarda Türkiye'nin yanı sıra Orta Doğu pazarına tedarik kabiliyeti stratejik bir avantaj olarak gözetilmelidir.
+
+Bağımsızlık: MRYTECH operasyonları, şirketin diğer dış ticaret veya farklı sektörlerdeki iştiraklerinden tamamen bağımsız, yalnızca bilişim ve güvenlik sistemlerine odaklı bir tüzel kişilik olarak ele alınmalıdır.

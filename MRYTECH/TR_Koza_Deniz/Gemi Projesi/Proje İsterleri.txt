@@ -1,0 +1,15 @@
+1 adet dome kamera gece görüş özellikli 24 ya da 48 mp
+
+3 adet dış mekan kamera Full HD
+
+4 adet makine dairesi kamera full hd hareket sensörlü tercihimiz
+
+3 ay kayıt alacak şekilde hard disk
+
+Bir adet 10-12 inç ekran hem kamera sistemini görecek hem geminin radarı bağlantılı olacak
+
+Salonda bulunan TV'ye sistemden hat çekilip görüntü oradan da izlenebilecek
+
+Dumen mevine sistemin takip edilmesi icin 37 ya da 42 ekran tv ünitesi
+Bir de 24 voltlu bu sistemi çalıştıracak şekilde akülerden çekilecek invertör olacak
+Dumen evindeki ekran ve kameralar inverterden beslenecek, geminin voltajı gitse dahi akülerden çalışmaya devam edecek

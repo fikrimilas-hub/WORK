@@ -1,0 +1,78 @@
+# ==============================================================================
+# PROPOSED .gitignore FOR C:\Users\DELL\OneDrive\Desktop\WORK
+# Status: DRAFT / PROPOSAL — DO NOT APPLY WITHOUT USER APPROVAL
+# Target location after approval: C:\Users\DELL\OneDrive\Desktop\WORK\.gitignore
+#
+# Purpose:
+# - Protect confidential business, payroll (KVKK), accounting, e-signature,
+#   WhatsApp backup, and customer commercial quotation files from accidental Git
+#   exposure.
+# - Preserve legitimate software source code (e.g., CRM MRYTECH HTML/Python,
+#   MRYTECH-Web-Projesi HTML/CSS/JS, Antigravity rules/skills/templates/docs).
+# ==============================================================================
+
+# --- 1. Secrets, Credentials & Local Environment ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*secret*.json
+*credential*.json
+
+# --- 2. Backups, Archives & Temporary Files ---
+.antigravity/backup/
+.antigravity/archive/
+AI/08_BACKUPS/*
+!AI/08_BACKUPS/README.md
+CRM MRYTECH/Yedekler/
+*.bak
+*.bak2
+*.bak_*
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
+
+# --- 3. Local Runtimes, Dependencies & Build Artifacts ---
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+build/
+lib/*.jar
+
+# --- 4. Confidential Company, Payroll (KVKK), Accounting & Personal Folders ---
+# Note: Only affects UNTRACKED files unless explicitly untracked later.
+FİLAS TEKSTİL/
+MUHASEBE/
+E-İmza/
+WhatsApp Backups/
+Dubai_Intersec/
+
+# --- 5. Commercial Documents inside MRYTECH (Preserves Software Source Code!) ---
+# IMPORTANT: Do NOT ignore entire MRYTECH/ directory because it contains
+# software projects like MRYTECH-Web-Projesi (HTML/CSS/JS/Widget).
+# Instead, ignore commercial office/PDF/archive document types and offer folders:
+CRM MRYTECH/Teklifler/
+MRYTECH/**/*.pdf
+MRYTECH/**/*.xlsx
+MRYTECH/**/*.xls
+MRYTECH/**/*.docx
+MRYTECH/**/*.doc
+MRYTECH/**/*.pptx
+MRYTECH/**/*.ppt
+MRYTECH/**/*.vcf
+MRYTECH/**/*.zip
+MRYTECH/**/*.rar
+MRYTECH/**/*.7z
+
+# --- 6. Legacy WordPress Backups & Sensitive Configs ---
+**/wp-config.php
+**/error_log
+MRYTECH/**/public_html/OLD/

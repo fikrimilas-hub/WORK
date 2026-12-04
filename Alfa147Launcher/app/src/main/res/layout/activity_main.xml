@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wallpaper">
+
+    <!-- Center Live Analog Clock -->
+    <com.alfa147.launcher.AnalogClockView
+        android:id="@+id/analogClock"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp" />
+
+    <!-- Right Side Widget Bar -->
+    <LinearLayout
+        android:layout_width="190dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingRight="20dp"
+        android:paddingEnd="20dp">
+
+        <!-- FM Radio Button -->
+        <Button
+            android:id="@+id/btnRadio"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/btn_glass"
+            android:text="📻  FM RADYO"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <!-- CarLink Button -->
+        <Button
+            android:id="@+id/btnCarLink"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/btn_glass"
+            android:text="📱  CARLINK"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <!-- All Apps Button -->
+        <Button
+            android:id="@+id/btnApps"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/btn_glass"
+            android:text="🎛️  UYGULAMALAR"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</RelativeLayout>

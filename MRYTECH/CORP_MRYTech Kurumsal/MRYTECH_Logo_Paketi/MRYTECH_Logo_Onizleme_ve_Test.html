@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MRYTECH • Kurumsal Logo Önizleme & Test Laboratuvarı</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+    .transition-custom { transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1); }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen p-4 md:p-8 antialiased">
+
+  <div class="max-w-6xl mx-auto space-y-8">
+    
+    <!-- Üst Başlık & Zemin Seçici -->
+    <header class="border-b border-slate-800 pb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold mb-2">
+          <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+          Onaylanan Kurumsal Kimlik
+        </div>
+        <h1 class="text-2xl md:text-3xl font-extrabold text-white tracking-tight">MRYTECH Logo Önizleme & Test Sistemi</h1>
+        <p class="text-slate-400 text-sm mt-1">Akıllı Kamera Lensi & Ağ Altyapısı Konsepti • Tüm Varyasyonlar ve Boyut Testleri</p>
+      </div>
+
+      <!-- Canlı Zemin Testi Butonları -->
+      <div class="bg-slate-800/90 p-1.5 rounded-xl border border-slate-700 flex items-center gap-1">
+        <span class="text-xs text-slate-400 font-medium px-2">Zemin Testi:</span>
+        <button onclick="setGlobalTheme('white')" id="btn-t-white" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm transition-custom">Beyaz</button>
+        <button onclick="setGlobalTheme('gray')" id="btn-t-gray" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-custom">Gri (Soft)</button>
+        <button onclick="setGlobalTheme('navy')" id="btn-t-navy" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-custom">Kurumsal Koyu</button>
+        <button onclick="setGlobalTheme('black')" id="btn-t-black" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-custom">Siyah (OLED)</button>
+      </div>
+    </header>
+
+    <!-- 4 Ana Logo Varyasyonu Kartları -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- 1. Renkli Ana Logo (Açık Zemin) -->
+      <div class="bg-slate-800/50 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col shadow-xl">
+        <div class="p-4 border-b border-slate-700/60 bg-slate-850 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-blue-400 uppercase tracking-wider">Varyasyon 01</span>
+            <h3 class="text-base font-bold text-white">Renkli Ana Kurumsal Logo</h3>
+          </div>
+          <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold bg-blue-500/20 text-blue-300">Web & Teklif</span>
+        </div>
+
+        <div id="box-v1" class="logo-box h-52 flex items-center justify-center p-6 bg-white transition-custom">
+          <!-- SVG Logo 1 -->
+          <svg id="svg-v1" class="w-full max-w-[340px] h-auto drop-shadow-xs" viewBox="0 0 520 120" fill="none">
+            <defs>
+              <linearGradient id="v1-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0066FF"/>
+                <stop offset="100%" stop-color="#00D2FF"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(15, 10)">
+              <line x1="10" y1="36" x2="42" y2="36" stroke="#0077FE" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="10" cy="36" r="7" fill="#0077FE"/>
+              <circle cx="10" cy="36" r="3" fill="#FFFFFF"/>
+              <line x1="10" y1="64" x2="42" y2="64" stroke="#0077FE" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="10" cy="64" r="7" fill="#0077FE"/>
+              <circle cx="10" cy="64" r="3" fill="#FFFFFF"/>
+              <circle cx="62" cy="50" r="44" stroke="url(#v1-grad)" stroke-width="5.5" stroke-dasharray="205 28" stroke-linecap="round" fill="none"/>
+              <path d="M 62 14 A 36 36 0 0 1 98 50 L 74 50 A 12 12 0 0 0 62 38 Z" fill="#09203F" class="fill-navy-target"/>
+              <path d="M 98 50 A 36 36 0 0 1 62 86 L 62 62 A 12 12 0 0 0 74 50 Z" fill="#0066FF"/>
+              <path d="M 62 86 A 36 36 0 0 1 26 50 L 50 50 A 12 12 0 0 0 62 62 Z" fill="#09203F" class="fill-navy-target"/>
+              <circle cx="62" cy="50" r="8.5" fill="url(#v1-grad)"/>
+              <circle cx="62" cy="50" r="3.5" fill="#FFFFFF"/>
+            </g>
+            <g transform="translate(150, 0)">
+              <text x="0" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="48" letter-spacing="-0.5" fill="#09203F" class="fill-navy-target">
+                MRY<tspan fill="#0066FF" font-weight="600">TECH</tspan>
+              </text>
+              <text x="2" y="93" font-family="'Inter', sans-serif" font-weight="600" font-size="12" letter-spacing="5" fill="#506680" class="fill-sub-target">
+                BİLİŞİM TEKNOLOJİLERİ
+              </text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="p-4 border-t border-slate-700/60 bg-slate-800/30 flex items-center justify-between text-xs">
+          <span class="text-slate-400">Kullanım: <strong>Beyaz Zemin, Antetli Kağıt, Açık Sunum</strong></span>
+          <button onclick="downloadAsSvg('svg-v1', 'MRYTECH_Logo_AcikZemin.svg')" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold transition-custom">
+            SVG İndir
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. Koyu Zemin Logosu (Ters Kontrast) -->
+      <div class="bg-slate-800/50 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col shadow-xl">
+        <div class="p-4 border-b border-slate-700/60 bg-slate-850 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-cyan-400 uppercase tracking-wider">Varyasyon 02</span>
+            <h3 class="text-base font-bold text-white">Koyu Zemin Logosu (Ters Kontrast)</h3>
+          </div>
+          <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold bg-cyan-500/20 text-cyan-300">Tabela & Koyu Sunum</span>
+        </div>
+
+        <div class="h-52 flex items-center justify-center p-6 bg-[#091B33]">
+          <!-- SVG Logo 2 -->
+          <svg id="svg-v2" class="w-full max-w-[340px] h-auto drop-shadow-md" viewBox="0 0 520 120" fill="none">
+            <defs>
+              <linearGradient id="v2-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00A3FF"/>
+                <stop offset="100%" stop-color="#00E5FF"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(15, 10)">
+              <line x1="10" y1="36" x2="42" y2="36" stroke="#00A3FF" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="10" cy="36" r="7" fill="#00A3FF"/>
+              <circle cx="10" cy="36" r="3" fill="#091B33"/>
+              <line x1="10" y1="64" x2="42" y2="64" stroke="#00A3FF" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="10" cy="64" r="7" fill="#00A3FF"/>
+              <circle cx="10" cy="64" r="3" fill="#091B33"/>
+              <circle cx="62" cy="50" r="44" stroke="url(#v2-grad)" stroke-width="5.5" stroke-dasharray="205 28" stroke-linecap="round" fill="none"/>
+              <path d="M 62 14 A 36 36 0 0 1 98 50 L 74 50 A 12 12 0 0 0 62 38 Z" fill="#FFFFFF"/>
+              <path d="M 98 50 A 36 36 0 0 1 62 86 L 62 62 A 12 12 0 0 0 74 50 Z" fill="#0080FF"/>
+              <path d="M 62 86 A 36 36 0 0 1 26 50 L 50 50 A 12 12 0 0 0 62 62 Z" fill="#FFFFFF"/>
+              <circle cx="62" cy="50" r="8.5" fill="url(#v2-grad)"/>
+              <circle cx="62" cy="50" r="3.5" fill="#091B33"/>
+            </g>
+            <g transform="translate(150, 0)">
+              <text x="0" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="48" letter-spacing="-0.5" fill="#FFFFFF">
+                MRY<tspan fill="#00A3FF" font-weight="600">TECH</tspan>
+              </text>
+              <text x="2" y="93" font-family="'Inter', sans-serif" font-weight="600" font-size="12" letter-spacing="5" fill="#94A3B8">
+                BİLİŞİM TEKNOLOJİLERİ
+              </text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="p-4 border-t border-slate-700/60 bg-slate-800/30 flex items-center justify-between text-xs">
+          <span class="text-slate-400">Kullanım: <strong>Lacivert Slaytlar, Fuar Panosu, Koyu Tabela</strong></span>
+          <button onclick="downloadAsSvg('svg-v2', 'MRYTECH_Logo_KoyuZemin.svg')" class="px-3 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-bold transition-custom">
+            SVG İndir
+          </button>
+        </div>
+      </div>
+
+      <!-- 3. Monokrom Siyah (Resmi Kaşe) -->
+      <div class="bg-slate-800/50 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col shadow-xl">
+        <div class="p-4 border-b border-slate-700/60 bg-slate-850 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Varyasyon 03</span>
+            <h3 class="text-base font-bold text-white">Monokrom Siyah (Resmi Kaşe & Tek Renk)</h3>
+          </div>
+          <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold bg-slate-700 text-slate-300">Kaşe & Lazer</span>
+        </div>
+
+        <div class="h-52 flex items-center justify-center p-6 bg-white">
+          <!-- SVG Logo 3 -->
+          <svg id="svg-v3" class="w-full max-w-[340px] h-auto drop-shadow-xs" viewBox="0 0 520 120" fill="none">
+            <g transform="translate(15, 10)">
+              <line x1="10" y1="36" x2="42" y2="36" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="10" cy="36" r="7" fill="#000000"/>
+              <circle cx="10" cy="36" r="3" fill="#FFFFFF"/>
+              <line x1="10" y1="64" x2="42" y2="64" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="10" cy="64" r="7" fill="#000000"/>
+              <circle cx="10" cy="64" r="3" fill="#FFFFFF"/>
+              <circle cx="62" cy="50" r="44" stroke="#000000" stroke-width="5.5" stroke-dasharray="205 28" stroke-linecap="round" fill="none"/>
+              <path d="M 62 14 A 36 36 0 0 1 98 50 L 74 50 A 12 12 0 0 0 62 38 Z" fill="#000000"/>
+              <path d="M 98 50 A 36 36 0 0 1 62 86 L 62 62 A 12 12 0 0 0 74 50 Z" fill="#000000"/>
+              <path d="M 62 86 A 36 36 0 0 1 26 50 L 50 50 A 12 12 0 0 0 62 62 Z" fill="#000000"/>
+              <circle cx="62" cy="50" r="8.5" fill="#000000"/>
+              <circle cx="62" cy="50" r="3.5" fill="#FFFFFF"/>
+            </g>
+            <g transform="translate(150, 0)">
+              <text x="0" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="48" letter-spacing="-0.5" fill="#000000">
+                MRY<tspan fill="#000000" font-weight="500">TECH</tspan>
+              </text>
+              <text x="2" y="93" font-family="'Inter', sans-serif" font-weight="600" font-size="12" letter-spacing="5" fill="#444444">
+                BİLİŞİM TEKNOLOJİLERİ
+              </text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="p-4 border-t border-slate-700/60 bg-slate-800/30 flex items-center justify-between text-xs">
+          <span class="text-slate-400">Kullanım: <strong>Şirket Kaşesi, Faks, Siyah-Beyaz Sözleşme</strong></span>
+          <button onclick="downloadAsSvg('svg-v3', 'MRYTECH_Logo_Monokrom_Siyah.svg')" class="px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-bold transition-custom">
+            SVG İndir
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. Kare Profil & Favicon -->
+      <div class="bg-slate-800/50 border border-slate-700/80 rounded-2xl overflow-hidden flex flex-col shadow-xl">
+        <div class="p-4 border-b border-slate-700/60 bg-slate-850 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider">Varyasyon 04</span>
+            <h3 class="text-base font-bold text-white">Kare Profil İkonu & Favicon</h3>
+          </div>
+          <span class="px-2.5 py-0.5 rounded text-[11px] font-semibold bg-indigo-500/20 text-indigo-300">Sosyal Medya & App</span>
+        </div>
+
+        <div class="h-52 flex items-center justify-center p-6 bg-slate-100">
+          <div class="w-32 h-32 rounded-3xl bg-[#09203F] p-3 shadow-lg flex items-center justify-center">
+            <!-- SVG İkon -->
+            <svg id="svg-v4" class="w-full h-full" viewBox="0 0 120 120" fill="none">
+              <defs>
+                <linearGradient id="v4-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0066FF"/>
+                  <stop offset="100%" stop-color="#00D2FF"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(6, 10)">
+                <line x1="8" y1="36" x2="38" y2="36" stroke="#00A3FF" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="8" cy="36" r="6.5" fill="#00A3FF"/>
+                <circle cx="8" cy="36" r="3" fill="#09203F"/>
+                <line x1="8" y1="64" x2="38" y2="64" stroke="#00A3FF" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="8" cy="64" r="6.5" fill="#00A3FF"/>
+                <circle cx="8" cy="36" r="3" fill="#09203F"/>
+                <circle cx="56" cy="50" r="42" stroke="url(#v4-grad)" stroke-width="5" stroke-dasharray="190 25" stroke-linecap="round" fill="none"/>
+                <path d="M 56 16 A 34 34 0 0 1 90 50 L 68 50 A 12 12 0 0 0 56 38 Z" fill="#FFFFFF"/>
+                <path d="M 90 50 A 34 34 0 0 1 56 84 L 56 62 A 12 12 0 0 0 68 50 Z" fill="#0080FF"/>
+                <path d="M 56 84 A 34 34 0 0 1 22 50 L 44 50 A 12 12 0 0 0 56 62 Z" fill="#FFFFFF"/>
+                <circle cx="56" cy="50" r="8" fill="url(#v4-grad)"/>
+                <circle cx="56" cy="50" r="3.5" fill="#09203F"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="p-4 border-t border-slate-700/60 bg-slate-800/30 flex items-center justify-between text-xs">
+          <span class="text-slate-400">Kullanım: <strong>WhatsApp Business, LinkedIn, Mobil İkon</strong></span>
+          <button onclick="downloadAsSvg('svg-v4', 'MRYTECH_Logo_Kare_Ikon.svg')" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition-custom">
+            SVG İndir
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Boyut & Ölçeklenebilirlik Stres Testleri (Sadece Konsept 1) -->
+    <section class="bg-slate-800/40 border border-slate-700 rounded-2xl p-6 space-y-6">
+      <div class="border-b border-slate-700/60 pb-4">
+        <h2 class="text-lg font-bold text-white">Konsept 1 • Gerçek Dünya Boyut Testleri</h2>
+        <p class="text-slate-400 text-xs">Dev bina tabelasından 16 piksel tarayıcı sekmesine kadar okunabilirlik ve keskinlik kontrolü.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-end">
+        <!-- 1. Web Header / Büyük Boy (240px) -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-semibold">
+            <span>Web Header</span>
+            <span class="font-mono text-[11px] text-blue-400">240 px</span>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-600 flex items-center justify-center min-h-[95px]">
+            <div class="w-[240px]">
+              <div id="test-large"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Kartvizit / E-Posta İmzası (140px) -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-semibold">
+            <span>E-Posta İmzası</span>
+            <span class="font-mono text-[11px] text-blue-400">140 px</span>
+          </div>
+          <div class="bg-white p-3 rounded-xl border border-slate-600 flex items-center justify-center min-h-[95px]">
+            <div class="w-[140px]">
+              <div id="test-medium"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Mobil Uygulama / Kare Avatar (48px) -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-semibold">
+            <span>App İkonu</span>
+            <span class="font-mono text-[11px] text-blue-400">48 px</span>
+          </div>
+          <div class="bg-white p-2 rounded-xl border border-slate-600 flex items-center justify-center min-h-[95px]">
+            <div class="w-12 h-12 rounded-xl bg-[#09203F] flex items-center justify-center shadow-md p-1.5">
+              <div id="test-app" class="w-8 h-8"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Favicon / Tarayıcı Sekmesi (16px) -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-semibold">
+            <span>Browser Favicon</span>
+            <span class="font-mono text-[11px] text-blue-400">16 px</span>
+          </div>
+          <div class="bg-slate-950 p-3 rounded-xl border border-slate-700 flex items-center min-h-[95px]">
+            <div class="flex items-center gap-2 px-3 py-1.5 bg-slate-800 rounded-md border border-slate-700 w-full">
+              <div id="test-favicon" class="w-4 h-4 flex items-center justify-center flex-shrink-0"></div>
+              <span class="text-[11px] text-slate-300 truncate font-sans">MRYTECH | Bilişim...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Renk Kodları & Tipografi Kılavuzu -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Renk Paleti -->
+      <div class="bg-slate-800/40 border border-slate-700 rounded-2xl p-6 space-y-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-blue-500"></span>
+          Resmi Renk Standartları
+        </h2>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-750">
+            <div class="w-full h-8 rounded-lg bg-[#09203F] mb-2 border border-slate-700"></div>
+            <div class="text-xs font-bold text-white">Gece Mavisi</div>
+            <div class="text-[11px] text-slate-400 font-mono">#09203F</div>
+            <div class="text-[10px] text-slate-500 mt-1">Ana Renk</div>
+          </div>
+          <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-750">
+            <div class="w-full h-8 rounded-lg bg-[#0066FF] mb-2"></div>
+            <div class="text-xs font-bold text-white">Siber Mavi</div>
+            <div class="text-[11px] text-slate-400 font-mono">#0066FF</div>
+            <div class="text-[10px] text-slate-500 mt-1">İkon & TECH</div>
+          </div>
+          <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-750">
+            <div class="w-full h-8 rounded-lg bg-[#00D2FF] mb-2"></div>
+            <div class="text-xs font-bold text-white">Cyan Veri</div>
+            <div class="text-[11px] text-slate-400 font-mono">#00D2FF</div>
+            <div class="text-[10px] text-slate-500 mt-1">Merkez Odak</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tipografi & Partner Uyumu -->
+      <div class="bg-slate-800/40 border border-slate-700 rounded-2xl p-6 space-y-4">
+        <h2 class="text-base font-bold text-white flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+          Kurumsal Kullanım Kuralları
+        </h2>
+        <ul class="text-xs text-slate-300 space-y-2.5">
+          <li class="flex items-start gap-2">
+            <span class="text-blue-400 font-bold">•</span>
+            <span><strong>Tipografi:</strong> Başlıkta <code>Plus Jakarta Sans</code>, alt başlıkta geniş harf aralıklı <code>Inter</code>.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-blue-400 font-bold">•</span>
+            <span><strong>Slogan Düzeni:</strong> Logoda yalnızca <strong>"BİLİŞİM TEKNOLOJİLERİ"</strong> kullanılır. Ticaret unvanı evrak dipnotlarındadır.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-blue-400 font-bold">•</span>
+            <span><strong>Genetec & VIVOTEK:</strong> Partner logolarıyla yan yana kullanılırken araya 1px gri dikey çizgi çekilmeli ve yükseklik eşitlenmelidir.</span>
+          </li>
+        </ul>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div id="toast-notify" class="fixed bottom-6 right-6 px-4 py-2.5 rounded-xl bg-blue-600 text-white text-xs font-semibold shadow-2xl transition-all duration-300 opacity-0 pointer-events-none transform translate-y-2">
+    İşlem Başarılı!
+  </div>
+
+  <script>
+    function setGlobalTheme(mode) {
+      const box1 = document.getElementById('box-v1');
+      const buttons = {
+        white: document.getElementById('btn-t-white'),
+        gray: document.getElementById('btn-t-gray'),
+        navy: document.getElementById('btn-t-navy'),
+        black: document.getElementById('btn-t-black')
+      };
+
+      Object.values(buttons).forEach(btn => {
+        btn.className = "px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-custom";
+      });
+
+      let bg = 'bg-white';
+      let isDark = false;
+
+      if (mode === 'white') {
+        bg = 'bg-white';
+        buttons.white.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm transition-custom";
+      } else if (mode === 'gray') {
+        bg = 'bg-slate-200';
+        buttons.gray.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-300 text-slate-900 shadow-sm transition-custom";
+      } else if (mode === 'navy') {
+        bg = 'bg-[#091B33]';
+        buttons.navy.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-600 text-white shadow-sm transition-custom";
+        isDark = true;
+      } else if (mode === 'black') {
+        bg = 'bg-black';
+        buttons.black.className = "px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-700 text-white shadow-sm transition-custom";
+        isDark = true;
+      }
+
+      box1.className = `logo-box h-52 flex items-center justify-center p-6 ${bg} transition-custom`;
+      box1.querySelectorAll('.fill-navy-target').forEach(el => el.setAttribute('fill', isDark ? '#FFFFFF' : '#09203F'));
+      box1.querySelectorAll('.fill-sub-target').forEach(el => el.setAttribute('fill', isDark ? '#94A3B8' : '#506680'));
+    }
+
+    function downloadAsSvg(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const serializer = new XMLSerializer();
+      const source = serializer.serializeToString(svg);
+      const blob = new Blob([source], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      const toast = document.getElementById('toast-notify');
+      toast.innerText = filename + " İndirildi!";
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2200);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const v1Svg = document.getElementById('svg-v1');
+      const v4Svg = document.getElementById('svg-v4');
+
+      if (v1Svg) {
+        document.getElementById('test-large').innerHTML = v1Svg.outerHTML;
+        document.getElementById('test-medium').innerHTML = v1Svg.outerHTML;
+      }
+      if (v4Svg) {
+        document.getElementById('test-app').innerHTML = v4Svg.outerHTML;
+        document.getElementById('test-favicon').innerHTML = v4Svg.outerHTML;
+      }
+    });
+  </script>
+</body>
+</html>

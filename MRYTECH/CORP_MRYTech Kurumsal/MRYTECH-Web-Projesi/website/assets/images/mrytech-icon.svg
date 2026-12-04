@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="icon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Arka Plan Yumuşak Kare (Opsiyonel / Şeffaf için kaldırılabilir) -->
+  <rect width="120" height="120" rx="28" fill="#09203F"/>
+
+  <!-- İkon: Akıllı Diyafram & Ağ Düğümleri -->
+  <g transform="translate(6, 10)">
+    <line x1="8" y1="36" x2="38" y2="36" stroke="#00A3FF" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="8" cy="36" r="6.5" fill="#00A3FF"/>
+    <circle cx="8" cy="36" r="3" fill="#09203F"/>
+
+    <line x1="8" y1="64" x2="38" y2="64" stroke="#00A3FF" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="8" cy="64" r="6.5" fill="#00A3FF"/>
+    <circle cx="8" cy="64" r="3" fill="#09203F"/>
+
+    <circle cx="56" cy="50" r="42" stroke="url(#icon-grad)" stroke-width="5" stroke-dasharray="190 25" stroke-linecap="round" fill="none"/>
+
+    <path d="M 56 16 A 34 34 0 0 1 90 50 L 68 50 A 12 12 0 0 0 56 38 Z" fill="#FFFFFF"/>
+    <path d="M 90 50 A 34 34 0 0 1 56 84 L 56 62 A 12 12 0 0 0 68 50 Z" fill="#0080FF"/>
+    <path d="M 56 84 A 34 34 0 0 1 22 50 L 44 50 A 12 12 0 0 0 56 62 Z" fill="#FFFFFF"/>
+
+    <circle cx="56" cy="50" r="8" fill="url(#icon-grad)"/>
+    <circle cx="56" cy="50" r="3.5" fill="#09203F"/>
+  </g>
+</svg>
